@@ -1,0 +1,306 @@
+{
+  "name": "Rex·分类与通用",
+  "description": "分类与通用图标（18+、电影、剧集、儿童、BL/GL 等），共 75 个；整合自 Speedo、罐罐、ginibond、huangxd；2026-12-17",
+  "icons": [
+    {
+      "name": "18+·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_18plus_1.png"
+    },
+    {
+      "name": "18+·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_18plus_2.png"
+    },
+    {
+      "name": "AV·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_av_style1.png"
+    },
+    {
+      "name": "AV·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_av_style2.png"
+    },
+    {
+      "name": "AV·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_av_style3.png"
+    },
+    {
+      "name": "AV·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_av_style4.png"
+    },
+    {
+      "name": "爆米花",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_bao_mi_hua.jpg"
+    },
+    {
+      "name": "BL·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_bl_style1.png"
+    },
+    {
+      "name": "BL·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_bl_style2.png"
+    },
+    {
+      "name": "BL·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_bl_style3.png"
+    },
+    {
+      "name": "BL·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_bl_style4.png"
+    },
+    {
+      "name": "播放菱形·橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_bo_fang_ling_xing_cheng.png"
+    },
+    {
+      "name": "播放菱形·粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_bo_fang_ling_xing_fen.png"
+    },
+    {
+      "name": "播放菱形·红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_bo_fang_ling_xing_hong.png"
+    },
+    {
+      "name": "播放菱形·蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_bo_fang_ling_xing_lan.png"
+    },
+    {
+      "name": "播放菱形·绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_bo_fang_ling_xing_lv.png"
+    },
+    {
+      "name": "播放菱形·浅紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_bo_fang_ling_xing_qian_zi.png"
+    },
+    {
+      "name": "播放菱形·青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_bo_fang_ling_xing_qing.png"
+    },
+    {
+      "name": "播放菱形·紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_bo_fang_ling_xing_zi.png"
+    },
+    {
+      "name": "大头·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_da_tou_1.png"
+    },
+    {
+      "name": "大头·10",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_da_tou_10.png"
+    },
+    {
+      "name": "大头·11",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_da_tou_11.png"
+    },
+    {
+      "name": "大头·12",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_da_tou_12.png"
+    },
+    {
+      "name": "大头·15",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_da_tou_15.png"
+    },
+    {
+      "name": "大头·16",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_da_tou_16.png"
+    },
+    {
+      "name": "大头·17",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_da_tou_17.png"
+    },
+    {
+      "name": "大头·18",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_da_tou_18.png"
+    },
+    {
+      "name": "大头·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_da_tou_2.png"
+    },
+    {
+      "name": "大头·9",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_da_tou_9.png"
+    },
+    {
+      "name": "电影·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_dian_ying_1.png"
+    },
+    {
+      "name": "电影·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_dian_ying_2.png"
+    },
+    {
+      "name": "儿童·兔兔·珠光·香芋紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_tu_tu_zhu_guang_xiang_yu_zi.png"
+    },
+    {
+      "name": "儿童·太阳·珠光·暖阳黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_tai_yang_zhu_guang_nuan_yang_huang.png"
+    },
+    {
+      "name": "儿童·小熊·珠光·蜜糖棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_xiao_xiong_zhu_guang_mi_tang_zong.png"
+    },
+    {
+      "name": "儿童·彩虹·珠光·糖果多彩",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_cai_hong_zhu_guang_tang_guo_duo_cai.png"
+    },
+    {
+      "name": "儿童·气球·珠光·糖果多彩",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_qi_qiu_zhu_guang_tang_guo_duo_cai.png"
+    },
+    {
+      "name": "儿童·积木·珠光·糖果多彩",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_ji_mu_zhu_guang_tang_guo_duo_cai.png"
+    },
+    {
+      "name": "儿童·兔兔·透明·香芋紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_tu_tu_tou_ming_xiang_yu_zi.png"
+    },
+    {
+      "name": "儿童·太阳·透明·暖阳黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_tai_yang_tou_ming_nuan_yang_huang.png"
+    },
+    {
+      "name": "儿童·小熊·透明·蜜糖棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_xiao_xiong_tou_ming_mi_tang_zong.png"
+    },
+    {
+      "name": "儿童·彩虹·透明·糖果多彩",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_cai_hong_tou_ming_tang_guo_duo_cai.png"
+    },
+    {
+      "name": "儿童·气球·透明·糖果多彩",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_qi_qiu_tou_ming_tang_guo_duo_cai.png"
+    },
+    {
+      "name": "儿童·积木·透明·糖果多彩",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_ji_mu_tou_ming_tang_guo_duo_cai.png"
+    },
+    {
+      "name": "儿童·兔兔·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_tu_tu_chun_bai.png"
+    },
+    {
+      "name": "儿童·太阳·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_tai_yang_chun_bai.png"
+    },
+    {
+      "name": "儿童·小熊·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_xiao_xiong_chun_bai.png"
+    },
+    {
+      "name": "儿童·彩虹·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_cai_hong_chun_bai.png"
+    },
+    {
+      "name": "儿童·气球·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_qi_qiu_chun_bai.png"
+    },
+    {
+      "name": "儿童·积木·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_ji_mu_chun_bai.png"
+    },
+    {
+      "name": "儿童教育·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_jiao_yu_style1.png"
+    },
+    {
+      "name": "儿童教育·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_jiao_yu_style2.png"
+    },
+    {
+      "name": "儿童教育·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_jiao_yu_style3.png"
+    },
+    {
+      "name": "儿童教育·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_er_tong_jiao_yu_style4.png"
+    },
+    {
+      "name": "GL·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_gl_style1.png"
+    },
+    {
+      "name": "GL·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_gl_style2.png"
+    },
+    {
+      "name": "GL·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_gl_style3.png"
+    },
+    {
+      "name": "GL·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_gl_style4.png"
+    },
+    {
+      "name": "国际平台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_guo_ji_ping_tai.jpg"
+    },
+    {
+      "name": "国内平台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_guo_nei_ping_tai.png"
+    },
+    {
+      "name": "哈哈",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_ha_ha.jpg"
+    },
+    {
+      "name": "花园宝宝 MakkaPakka·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_hua_yuan_bao_bao_makkapakka_style1.png"
+    },
+    {
+      "name": "花园宝宝 MakkaPakka·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_hua_yuan_bao_bao_makkapakka_style2.png"
+    },
+    {
+      "name": "花园宝宝 MakkaPakka·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_hua_yuan_bao_bao_makkapakka_style3.png"
+    },
+    {
+      "name": "花园宝宝 MakkaPakka·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_hua_yuan_bao_bao_makkapakka_style4.png"
+    },
+    {
+      "name": "禁止",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_jin_zhi.jpg"
+    },
+    {
+      "name": "剧集·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_ju_ji_1.png"
+    },
+    {
+      "name": "剧集·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_ju_ji_2.png"
+    },
+    {
+      "name": "Patreon·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_patreon_1.png"
+    },
+    {
+      "name": "Patreon·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_patreon_2.png"
+    },
+    {
+      "name": "Pinterest",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_pinterest.png"
+    },
+    {
+      "name": "Reddit",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_reddit.png"
+    },
+    {
+      "name": "外卖",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_wai_mai.png"
+    },
+    {
+      "name": "小恐龙·珠光·珊瑚粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_xiao_kong_long_zhu_guang_shan_hu_fen.png"
+    },
+    {
+      "name": "小恐龙·透明·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_xiao_kong_long_tou_ming_chun_bai.png"
+    },
+    {
+      "name": "阳光",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_yang_guang.jpg"
+    }
+  ]
+}

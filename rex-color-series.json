@@ -1,0 +1,942 @@
+{
+  "name": "Rex·REX 配色系列",
+  "description": "REX 图标的珠光、透明、纯白多色系列，共 234 个；整合自 Speedo；2026-12-17",
+  "icons": [
+    {
+      "name": "REX·珠光·中灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_zhong_hui.png"
+    },
+    {
+      "name": "REX·珠光·亮橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_liang_cheng.png"
+    },
+    {
+      "name": "REX·珠光·亮绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_liang_lv.png"
+    },
+    {
+      "name": "REX·珠光·兰花紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_lan_hua_zi.png"
+    },
+    {
+      "name": "REX·珠光·可可棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_ke_ke_zong.png"
+    },
+    {
+      "name": "REX·珠光·孔雀石绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_kong_que_shi_lv.png"
+    },
+    {
+      "name": "REX·珠光·山茶红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shan_cha_hong.png"
+    },
+    {
+      "name": "REX·珠光·开心果绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_kai_xin_guo_lv.png"
+    },
+    {
+      "name": "REX·珠光·普鲁士蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_pu_lu_shi_lan.png"
+    },
+    {
+      "name": "REX·珠光·木槿紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_mu_jin_zi.png"
+    },
+    {
+      "name": "REX·珠光·杏橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_xing_cheng.png"
+    },
+    {
+      "name": "REX·珠光·杜鹃粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_du_juan_fen.png"
+    },
+    {
+      "name": "REX·珠光·柿子橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shi_zi_cheng.png"
+    },
+    {
+      "name": "REX·珠光·栀子黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_zhi_zi_huang.png"
+    },
+    {
+      "name": "REX·珠光·栗壳棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_li_ke_zong.png"
+    },
+    {
+      "name": "REX·珠光·洋红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_yang_hong.png"
+    },
+    {
+      "name": "REX·珠光·浅兰花紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_lan_hua_zi.png"
+    },
+    {
+      "name": "REX·珠光·浅可可棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_ke_ke_zong.png"
+    },
+    {
+      "name": "REX·珠光·浅孔雀石绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_kong_que_shi_lv.png"
+    },
+    {
+      "name": "REX·珠光·浅山茶红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_shan_cha_hong.png"
+    },
+    {
+      "name": "REX·珠光·浅开心果绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_kai_xin_guo_lv.png"
+    },
+    {
+      "name": "REX·珠光·浅普鲁士蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_pu_lu_shi_lan.png"
+    },
+    {
+      "name": "REX·珠光·浅木槿紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_mu_jin_zi.png"
+    },
+    {
+      "name": "REX·珠光·浅杏橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_xing_cheng.png"
+    },
+    {
+      "name": "REX·珠光·浅杜鹃粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_du_juan_fen.png"
+    },
+    {
+      "name": "REX·珠光·浅柿子橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_shi_zi_cheng.png"
+    },
+    {
+      "name": "REX·珠光·浅栀子黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_zhi_zi_huang.png"
+    },
+    {
+      "name": "REX·珠光·浅栗壳棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_li_ke_zong.png"
+    },
+    {
+      "name": "REX·珠光·浅海藻绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_hai_zao_lv.png"
+    },
+    {
+      "name": "REX·珠光·浅湖水蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_hu_shui_lan.png"
+    },
+    {
+      "name": "REX·珠光·浅玫瑰棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_mei_gui_zong.png"
+    },
+    {
+      "name": "REX·珠光·浅石榴红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_shi_liu_hong.png"
+    },
+    {
+      "name": "REX·珠光·浅竹叶绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_zhu_ye_lv.png"
+    },
+    {
+      "name": "REX·珠光·浅紫水晶",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_zi_shui_jing.png"
+    },
+    {
+      "name": "REX·珠光·浅紫灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_zi_hui.png"
+    },
+    {
+      "name": "REX·珠光·浅紫藤紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_zi_teng_zi.png"
+    },
+    {
+      "name": "REX·珠光·浅群青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_qun_qing.png"
+    },
+    {
+      "name": "REX·珠光·浅胭脂红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_yan_zhi_hong.png"
+    },
+    {
+      "name": "REX·珠光·浅苔原绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_tai_yuan_lv.png"
+    },
+    {
+      "name": "REX·珠光·浅蓝灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_lan_hui.png"
+    },
+    {
+      "name": "REX·珠光·浅蓝碧玺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_lan_bi_xi.png"
+    },
+    {
+      "name": "REX·珠光·浅蔓越莓红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_man_yue_mei_hong.png"
+    },
+    {
+      "name": "REX·珠光·浅藏红花橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_zang_hong_hua_cheng.png"
+    },
+    {
+      "name": "REX·珠光·浅金盏黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_jin_zhan_huang.png"
+    },
+    {
+      "name": "REX·珠光·浅钴蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_gu_lan.png"
+    },
+    {
+      "name": "REX·珠光·浅龙胆紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qian_long_dan_zi.png"
+    },
+    {
+      "name": "REX·珠光·海藻绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_hai_zao_lv.png"
+    },
+    {
+      "name": "REX·珠光·深兰花紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_lan_hua_zi.png"
+    },
+    {
+      "name": "REX·珠光·深可可棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_ke_ke_zong.png"
+    },
+    {
+      "name": "REX·珠光·深孔雀石绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_kong_que_shi_lv.png"
+    },
+    {
+      "name": "REX·珠光·深山茶红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_shan_cha_hong.png"
+    },
+    {
+      "name": "REX·珠光·深开心果绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_kai_xin_guo_lv.png"
+    },
+    {
+      "name": "REX·珠光·深普鲁士蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_pu_lu_shi_lan.png"
+    },
+    {
+      "name": "REX·珠光·深木槿紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_mu_jin_zi.png"
+    },
+    {
+      "name": "REX·珠光·深杏橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_xing_cheng.png"
+    },
+    {
+      "name": "REX·珠光·深杜鹃粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_du_juan_fen.png"
+    },
+    {
+      "name": "REX·珠光·深柿子橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_shi_zi_cheng.png"
+    },
+    {
+      "name": "REX·珠光·深栀子黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_zhi_zi_huang.png"
+    },
+    {
+      "name": "REX·珠光·深栗壳棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_li_ke_zong.png"
+    },
+    {
+      "name": "REX·珠光·深海藻绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_hai_zao_lv.png"
+    },
+    {
+      "name": "REX·珠光·深湖水蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_hu_shui_lan.png"
+    },
+    {
+      "name": "REX·珠光·深玫瑰棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_mei_gui_zong.png"
+    },
+    {
+      "name": "REX·珠光·深石榴红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_shi_liu_hong.png"
+    },
+    {
+      "name": "REX·珠光·深竹叶绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_zhu_ye_lv.png"
+    },
+    {
+      "name": "REX·珠光·深紫水晶",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_zi_shui_jing.png"
+    },
+    {
+      "name": "REX·珠光·深紫灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_zi_hui.png"
+    },
+    {
+      "name": "REX·珠光·深紫藤紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_zi_teng_zi.png"
+    },
+    {
+      "name": "REX·珠光·深群青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_qun_qing.png"
+    },
+    {
+      "name": "REX·珠光·深胭脂红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_yan_zhi_hong.png"
+    },
+    {
+      "name": "REX·珠光·深苔原绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_tai_yuan_lv.png"
+    },
+    {
+      "name": "REX·珠光·深蓝灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_lan_hui.png"
+    },
+    {
+      "name": "REX·珠光·深蓝碧玺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_lan_bi_xi.png"
+    },
+    {
+      "name": "REX·珠光·深蔓越莓红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_man_yue_mei_hong.png"
+    },
+    {
+      "name": "REX·珠光·深藏红花橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_zang_hong_hua_cheng.png"
+    },
+    {
+      "name": "REX·珠光·深金盏黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_jin_zhan_huang.png"
+    },
+    {
+      "name": "REX·珠光·深钴蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_gu_lan.png"
+    },
+    {
+      "name": "REX·珠光·深龙胆紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shen_long_dan_zi.png"
+    },
+    {
+      "name": "REX·珠光·湖水蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_hu_shui_lan.png"
+    },
+    {
+      "name": "REX·珠光·玫瑰棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_mei_gui_zong.png"
+    },
+    {
+      "name": "REX·珠光·石榴红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_shi_liu_hong.png"
+    },
+    {
+      "name": "REX·珠光·竹叶绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_zhu_ye_lv.png"
+    },
+    {
+      "name": "REX·珠光·紫水晶",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_zi_shui_jing.png"
+    },
+    {
+      "name": "REX·珠光·紫灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_zi_hui.png"
+    },
+    {
+      "name": "REX·珠光·紫藤紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_zi_teng_zi.png"
+    },
+    {
+      "name": "REX·珠光·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_chun_bai.png"
+    },
+    {
+      "name": "REX·珠光·纯红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_chun_hong.png"
+    },
+    {
+      "name": "REX·珠光·纯蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_chun_lan.png"
+    },
+    {
+      "name": "REX·珠光·纯青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_chun_qing.png"
+    },
+    {
+      "name": "REX·珠光·纯黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_chun_huang.png"
+    },
+    {
+      "name": "REX·珠光·纯黑",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_chun_hei.png"
+    },
+    {
+      "name": "REX·珠光·群青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_qun_qing.png"
+    },
+    {
+      "name": "REX·珠光·胭脂红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_yan_zhi_hong.png"
+    },
+    {
+      "name": "REX·珠光·苔原绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_tai_yuan_lv.png"
+    },
+    {
+      "name": "REX·珠光·蓝灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_lan_hui.png"
+    },
+    {
+      "name": "REX·珠光·蓝碧玺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_lan_bi_xi.png"
+    },
+    {
+      "name": "REX·珠光·蔓越莓红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_man_yue_mei_hong.png"
+    },
+    {
+      "name": "REX·珠光·藏红花橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_zang_hong_hua_cheng.png"
+    },
+    {
+      "name": "REX·珠光·金盏黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_jin_zhan_huang.png"
+    },
+    {
+      "name": "REX·珠光·钴蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_gu_lan.png"
+    },
+    {
+      "name": "REX·珠光·龙胆紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_zhu_guang_long_dan_zi.png"
+    },
+    {
+      "name": "REX·透明·中灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_zhong_hui.png"
+    },
+    {
+      "name": "REX·透明·亮橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_liang_cheng.png"
+    },
+    {
+      "name": "REX·透明·亮绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_liang_lv.png"
+    },
+    {
+      "name": "REX·透明·兰花紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_lan_hua_zi.png"
+    },
+    {
+      "name": "REX·加强珠光·透明·极光青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_jia_qiang_zhu_guang_tou_ming_ji_guang_qing.png"
+    },
+    {
+      "name": "REX·加强珠光·透明·樱桃红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_jia_qiang_zhu_guang_tou_ming_ying_tao_hong.png"
+    },
+    {
+      "name": "REX·加强珠光·透明·海洋蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_jia_qiang_zhu_guang_tou_ming_hai_yang_lan.png"
+    },
+    {
+      "name": "REX·加强珠光·透明·玫瑰粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_jia_qiang_zhu_guang_tou_ming_mei_gui_fen.png"
+    },
+    {
+      "name": "REX·加强珠光·透明·珊瑚橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_jia_qiang_zhu_guang_tou_ming_shan_hu_cheng.png"
+    },
+    {
+      "name": "REX·加强珠光·透明·琥珀金",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_jia_qiang_zhu_guang_tou_ming_hu_po_jin.png"
+    },
+    {
+      "name": "REX·加强珠光·透明·石墨银灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_jia_qiang_zhu_guang_tou_ming_shi_mo_yin_hui.png"
+    },
+    {
+      "name": "REX·加强珠光·透明·翡翠绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_jia_qiang_zhu_guang_tou_ming_fei_cui_lv.png"
+    },
+    {
+      "name": "REX·原珠光·透明·极光青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_yuan_zhu_guang_tou_ming_ji_guang_qing.png"
+    },
+    {
+      "name": "REX·原珠光·透明·樱桃红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_yuan_zhu_guang_tou_ming_ying_tao_hong.png"
+    },
+    {
+      "name": "REX·原珠光·透明·海洋蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_yuan_zhu_guang_tou_ming_hai_yang_lan.png"
+    },
+    {
+      "name": "REX·原珠光·透明·玫瑰粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_yuan_zhu_guang_tou_ming_mei_gui_fen.png"
+    },
+    {
+      "name": "REX·原珠光·透明·珊瑚橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_yuan_zhu_guang_tou_ming_shan_hu_cheng.png"
+    },
+    {
+      "name": "REX·原珠光·透明·琥珀金",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_yuan_zhu_guang_tou_ming_hu_po_jin.png"
+    },
+    {
+      "name": "REX·原珠光·透明·石墨银灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_yuan_zhu_guang_tou_ming_shi_mo_yin_hui.png"
+    },
+    {
+      "name": "REX·原珠光·透明·翡翠绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_yuan_zhu_guang_tou_ming_fei_cui_lv.png"
+    },
+    {
+      "name": "REX·透明·可可棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_ke_ke_zong.png"
+    },
+    {
+      "name": "REX·透明·孔雀石绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_kong_que_shi_lv.png"
+    },
+    {
+      "name": "REX·透明·山茶红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shan_cha_hong.png"
+    },
+    {
+      "name": "REX·幻彩·透明·冰川蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_huan_cai_tou_ming_bing_chuan_lan.png"
+    },
+    {
+      "name": "REX·幻彩·透明·星云紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_huan_cai_tou_ming_xing_yun_zi.png"
+    },
+    {
+      "name": "REX·幻彩·透明·极光幻彩",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_huan_cai_tou_ming_ji_guang_huan_cai.png"
+    },
+    {
+      "name": "REX·幻彩·透明·烟岚蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_huan_cai_tou_ming_yan_lan_lan.png"
+    },
+    {
+      "name": "REX·幻彩·透明·玫瑰金",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_huan_cai_tou_ming_mei_gui_jin.png"
+    },
+    {
+      "name": "REX·幻彩·透明·薄荷玉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_huan_cai_tou_ming_bo_he_yu.png"
+    },
+    {
+      "name": "REX·幻彩·透明·蜜桃粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_huan_cai_tou_ming_mi_tao_fen.png"
+    },
+    {
+      "name": "REX·幻彩·透明·雾丁香",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_huan_cai_tou_ming_wu_ding_xiang.png"
+    },
+    {
+      "name": "REX·幻彩·透明·青柠金",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_huan_cai_tou_ming_qing_ning_jin.png"
+    },
+    {
+      "name": "REX·幻彩·透明·香槟金",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_huan_cai_tou_ming_xiang_bin_jin.png"
+    },
+    {
+      "name": "REX·透明·开心果绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_kai_xin_guo_lv.png"
+    },
+    {
+      "name": "REX·透明·普鲁士蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_pu_lu_shi_lan.png"
+    },
+    {
+      "name": "REX·透明·木槿紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_mu_jin_zi.png"
+    },
+    {
+      "name": "REX·透明·杏橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_xing_cheng.png"
+    },
+    {
+      "name": "REX·透明·杜鹃粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_du_juan_fen.png"
+    },
+    {
+      "name": "REX·透明·极光青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_ji_guang_qing.png"
+    },
+    {
+      "name": "REX·透明·柿子橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shi_zi_cheng.png"
+    },
+    {
+      "name": "REX·透明·栀子黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_zhi_zi_huang.png"
+    },
+    {
+      "name": "REX·透明·栗壳棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_li_ke_zong.png"
+    },
+    {
+      "name": "REX·透明·樱桃红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_ying_tao_hong.png"
+    },
+    {
+      "name": "REX·透明·洋红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_yang_hong.png"
+    },
+    {
+      "name": "REX·透明·浅兰花紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_lan_hua_zi.png"
+    },
+    {
+      "name": "REX·透明·浅可可棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_ke_ke_zong.png"
+    },
+    {
+      "name": "REX·透明·浅孔雀石绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_kong_que_shi_lv.png"
+    },
+    {
+      "name": "REX·透明·浅山茶红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_shan_cha_hong.png"
+    },
+    {
+      "name": "REX·透明·浅开心果绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_kai_xin_guo_lv.png"
+    },
+    {
+      "name": "REX·透明·浅普鲁士蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_pu_lu_shi_lan.png"
+    },
+    {
+      "name": "REX·透明·浅木槿紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_mu_jin_zi.png"
+    },
+    {
+      "name": "REX·透明·浅杏橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_xing_cheng.png"
+    },
+    {
+      "name": "REX·透明·浅杜鹃粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_du_juan_fen.png"
+    },
+    {
+      "name": "REX·透明·浅柿子橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_shi_zi_cheng.png"
+    },
+    {
+      "name": "REX·透明·浅栀子黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_zhi_zi_huang.png"
+    },
+    {
+      "name": "REX·透明·浅栗壳棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_li_ke_zong.png"
+    },
+    {
+      "name": "REX·透明·浅海藻绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_hai_zao_lv.png"
+    },
+    {
+      "name": "REX·透明·浅湖水蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_hu_shui_lan.png"
+    },
+    {
+      "name": "REX·透明·浅玫瑰棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_mei_gui_zong.png"
+    },
+    {
+      "name": "REX·透明·浅石榴红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_shi_liu_hong.png"
+    },
+    {
+      "name": "REX·透明·浅竹叶绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_zhu_ye_lv.png"
+    },
+    {
+      "name": "REX·透明·浅紫水晶",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_zi_shui_jing.png"
+    },
+    {
+      "name": "REX·透明·浅紫灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_zi_hui.png"
+    },
+    {
+      "name": "REX·透明·浅紫藤紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_zi_teng_zi.png"
+    },
+    {
+      "name": "REX·透明·浅群青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_qun_qing.png"
+    },
+    {
+      "name": "REX·透明·浅胭脂红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_yan_zhi_hong.png"
+    },
+    {
+      "name": "REX·透明·浅苔原绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_tai_yuan_lv.png"
+    },
+    {
+      "name": "REX·透明·浅蓝灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_lan_hui.png"
+    },
+    {
+      "name": "REX·透明·浅蓝碧玺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_lan_bi_xi.png"
+    },
+    {
+      "name": "REX·透明·浅蔓越莓红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_man_yue_mei_hong.png"
+    },
+    {
+      "name": "REX·透明·浅藏红花橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_zang_hong_hua_cheng.png"
+    },
+    {
+      "name": "REX·透明·浅金盏黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_jin_zhan_huang.png"
+    },
+    {
+      "name": "REX·透明·浅钴蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_gu_lan.png"
+    },
+    {
+      "name": "REX·透明·浅龙胆紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qian_long_dan_zi.png"
+    },
+    {
+      "name": "REX·透明·海洋蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_hai_yang_lan.png"
+    },
+    {
+      "name": "REX·透明·海藻绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_hai_zao_lv.png"
+    },
+    {
+      "name": "REX·透明·深兰花紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_lan_hua_zi.png"
+    },
+    {
+      "name": "REX·透明·深可可棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_ke_ke_zong.png"
+    },
+    {
+      "name": "REX·透明·深孔雀石绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_kong_que_shi_lv.png"
+    },
+    {
+      "name": "REX·透明·深山茶红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_shan_cha_hong.png"
+    },
+    {
+      "name": "REX·透明·深开心果绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_kai_xin_guo_lv.png"
+    },
+    {
+      "name": "REX·透明·深普鲁士蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_pu_lu_shi_lan.png"
+    },
+    {
+      "name": "REX·透明·深木槿紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_mu_jin_zi.png"
+    },
+    {
+      "name": "REX·透明·深杏橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_xing_cheng.png"
+    },
+    {
+      "name": "REX·透明·深杜鹃粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_du_juan_fen.png"
+    },
+    {
+      "name": "REX·透明·深柿子橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_shi_zi_cheng.png"
+    },
+    {
+      "name": "REX·透明·深栀子黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_zhi_zi_huang.png"
+    },
+    {
+      "name": "REX·透明·深栗壳棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_li_ke_zong.png"
+    },
+    {
+      "name": "REX·透明·深海藻绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_hai_zao_lv.png"
+    },
+    {
+      "name": "REX·透明·深湖水蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_hu_shui_lan.png"
+    },
+    {
+      "name": "REX·透明·深玫瑰棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_mei_gui_zong.png"
+    },
+    {
+      "name": "REX·透明·深石榴红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_shi_liu_hong.png"
+    },
+    {
+      "name": "REX·透明·深竹叶绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_zhu_ye_lv.png"
+    },
+    {
+      "name": "REX·透明·深紫水晶",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_zi_shui_jing.png"
+    },
+    {
+      "name": "REX·透明·深紫灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_zi_hui.png"
+    },
+    {
+      "name": "REX·透明·深紫藤紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_zi_teng_zi.png"
+    },
+    {
+      "name": "REX·透明·深群青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_qun_qing.png"
+    },
+    {
+      "name": "REX·透明·深胭脂红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_yan_zhi_hong.png"
+    },
+    {
+      "name": "REX·透明·深苔原绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_tai_yuan_lv.png"
+    },
+    {
+      "name": "REX·透明·深蓝灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_lan_hui.png"
+    },
+    {
+      "name": "REX·透明·深蓝碧玺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_lan_bi_xi.png"
+    },
+    {
+      "name": "REX·透明·深蔓越莓红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_man_yue_mei_hong.png"
+    },
+    {
+      "name": "REX·透明·深藏红花橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_zang_hong_hua_cheng.png"
+    },
+    {
+      "name": "REX·透明·深金盏黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_jin_zhan_huang.png"
+    },
+    {
+      "name": "REX·透明·深钴蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_gu_lan.png"
+    },
+    {
+      "name": "REX·透明·深龙胆紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shen_long_dan_zi.png"
+    },
+    {
+      "name": "REX·透明·湖水蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_hu_shui_lan.png"
+    },
+    {
+      "name": "REX·透明·玫瑰棕",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_mei_gui_zong.png"
+    },
+    {
+      "name": "REX·透明·玫瑰粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_mei_gui_fen.png"
+    },
+    {
+      "name": "REX·透明·珊瑚橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shan_hu_cheng.png"
+    },
+    {
+      "name": "REX·透明·琥珀金",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_hu_po_jin.png"
+    },
+    {
+      "name": "REX·透明·石墨银灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shi_mo_yin_hui.png"
+    },
+    {
+      "name": "REX·透明·石榴红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_shi_liu_hong.png"
+    },
+    {
+      "name": "REX·透明·竹叶绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_zhu_ye_lv.png"
+    },
+    {
+      "name": "REX·透明·紫水晶",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_zi_shui_jing.png"
+    },
+    {
+      "name": "REX·透明·紫灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_zi_hui.png"
+    },
+    {
+      "name": "REX·透明·紫藤紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_zi_teng_zi.png"
+    },
+    {
+      "name": "REX·透明·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_chun_bai.png"
+    },
+    {
+      "name": "REX·透明·纯红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_chun_hong.png"
+    },
+    {
+      "name": "REX·透明·纯蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_chun_lan.png"
+    },
+    {
+      "name": "REX·透明·纯青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_chun_qing.png"
+    },
+    {
+      "name": "REX·透明·纯黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_chun_huang.png"
+    },
+    {
+      "name": "REX·透明·纯黑",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_chun_hei.png"
+    },
+    {
+      "name": "REX·透明·群青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_qun_qing.png"
+    },
+    {
+      "name": "REX·透明·翡翠绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_fei_cui_lv.png"
+    },
+    {
+      "name": "REX·透明·胭脂红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_yan_zhi_hong.png"
+    },
+    {
+      "name": "REX·透明·苔原绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_tai_yuan_lv.png"
+    },
+    {
+      "name": "REX·透明·蓝灰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_lan_hui.png"
+    },
+    {
+      "name": "REX·透明·蓝碧玺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_lan_bi_xi.png"
+    },
+    {
+      "name": "REX·透明·蔓越莓红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_man_yue_mei_hong.png"
+    },
+    {
+      "name": "REX·透明·藏红花橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_zang_hong_hua_cheng.png"
+    },
+    {
+      "name": "REX·透明·金盏黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_jin_zhan_huang.png"
+    },
+    {
+      "name": "REX·透明·钴蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_gu_lan.png"
+    },
+    {
+      "name": "REX·透明·龙胆紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rexcolor_rex_tou_ming_long_dan_zi.png"
+    }
+  ]
+}

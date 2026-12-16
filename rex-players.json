@@ -1,0 +1,122 @@
+{
+  "name": "Rex·播放器",
+  "description": "Rex、Emby、Jellyfin、Plex、APTV、Infuse 等播放器图标，共 29 个；整合自 罐罐、sooyaaabo、ginibond、huangxd；2026-12-17",
+  "icons": [
+    {
+      "name": "APTV·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_aptv_style1.png"
+    },
+    {
+      "name": "APTV·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_aptv_style2.png"
+    },
+    {
+      "name": "APTV·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_aptv_style3.png"
+    },
+    {
+      "name": "APTV·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_aptv_style4.png"
+    },
+    {
+      "name": "Emby·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_emby_style1.png"
+    },
+    {
+      "name": "Emby·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_emby_style2.png"
+    },
+    {
+      "name": "Emby·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_emby_style3.png"
+    },
+    {
+      "name": "Emby·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_emby_style4.png"
+    },
+    {
+      "name": "Emby·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_emby_1.png"
+    },
+    {
+      "name": "Emby·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_emby_2.png"
+    },
+    {
+      "name": "Emby·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_emby_3.png"
+    },
+    {
+      "name": "Emby·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_emby_4.png"
+    },
+    {
+      "name": "Emby·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_emby_5.png"
+    },
+    {
+      "name": "EplayerX",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_eplayerx.png"
+    },
+    {
+      "name": "Infuse",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_infuse.png"
+    },
+    {
+      "name": "Jellyfin·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_jellyfin_style1.png"
+    },
+    {
+      "name": "Jellyfin·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_jellyfin_style2.png"
+    },
+    {
+      "name": "Jellyfin·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_jellyfin_style3.png"
+    },
+    {
+      "name": "Jellyfin·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_jellyfin_style4.png"
+    },
+    {
+      "name": "Jellyfin",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_jellyfin.png"
+    },
+    {
+      "name": "Marmot Plex",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_marmot_plex.png"
+    },
+    {
+      "name": "Plex·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_plex_1.png"
+    },
+    {
+      "name": "Plex·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_plex_2.png"
+    },
+    {
+      "name": "Plex·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_plex_3.png"
+    },
+    {
+      "name": "Plex·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_plex_4.png"
+    },
+    {
+      "name": "Rex·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_rex_style1.png"
+    },
+    {
+      "name": "Rex·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_rex_style2.png"
+    },
+    {
+      "name": "Rex·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_rex_style3.png"
+    },
+    {
+      "name": "Rex·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_rex_style4.png"
+    }
+  ]
+}

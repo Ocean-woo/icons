@@ -1,0 +1,78 @@
+{
+  "name": "Rex·评分与数据",
+  "description": "影视评分与数据网站图标，共 18 个；整合自 sooyaaabo、ginibond；2026-12-17",
+  "icons": [
+    {
+      "name": "Bangumi·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_bangumi_1.png"
+    },
+    {
+      "name": "Bangumi·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_bangumi_2.png"
+    },
+    {
+      "name": "豆瓣",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_dou_ban.png"
+    },
+    {
+      "name": "IMDb",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_imdb.png"
+    },
+    {
+      "name": "烂番茄·新鲜",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_lan_fan_qie_xin_xian.png"
+    },
+    {
+      "name": "烂番茄·腐烂",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_lan_fan_qie_fu_lan.png"
+    },
+    {
+      "name": "烂番茄·观众好评",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_lan_fan_qie_guan_zhong_hao_ping.png"
+    },
+    {
+      "name": "烂番茄·观众差评",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_lan_fan_qie_guan_zhong_cha_ping.png"
+    },
+    {
+      "name": "烂番茄·新鲜·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_lan_fan_qie_xin_xian_2.png"
+    },
+    {
+      "name": "烂番茄·新鲜·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_lan_fan_qie_xin_xian_3.png"
+    },
+    {
+      "name": "烂番茄·腐烂·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_lan_fan_qie_fu_lan_2.png"
+    },
+    {
+      "name": "烂番茄·热门",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_lan_fan_qie_re_men.png"
+    },
+    {
+      "name": "烂番茄·认证新鲜",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_lan_fan_qie_ren_zheng_xin_xian.png"
+    },
+    {
+      "name": "烂番茄·爆米花",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_lan_fan_qie_bao_mi_hua.png"
+    },
+    {
+      "name": "烂番茄·观众",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_lan_fan_qie_guan_zhong.png"
+    },
+    {
+      "name": "Metacritic",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_metacritic.png"
+    },
+    {
+      "name": "时光网 Mtime",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_shi_guang_wang_mtime.png"
+    },
+    {
+      "name": "TMDB",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_rating_tmdb.png"
+    }
+  ]
+}

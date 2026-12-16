@@ -1,0 +1,318 @@
+{
+  "name": "Rex·网盘与工具",
+  "description": "网盘、媒体库工具、订阅与 AI 工具图标，共 78 个；整合自 罐罐、sooyaaabo、ginibond、huangxd；2026-12-17",
+  "icons": [
+    {
+      "name": "115 网盘·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_115_wang_pan_style1.png"
+    },
+    {
+      "name": "115 网盘·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_115_wang_pan_style2.png"
+    },
+    {
+      "name": "115 网盘·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_115_wang_pan_style3.png"
+    },
+    {
+      "name": "115 网盘·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_115_wang_pan_style4.png"
+    },
+    {
+      "name": "115 网盘·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_115_wang_pan_1.png"
+    },
+    {
+      "name": "115 网盘·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_115_wang_pan_2.png"
+    },
+    {
+      "name": "123 云盘·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_123_yun_pan_1.png"
+    },
+    {
+      "name": "123 云盘·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_123_yun_pan_2.gif"
+    },
+    {
+      "name": "AI 智能·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_ai_zhi_neng_1.png"
+    },
+    {
+      "name": "AI 智能·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_ai_zhi_neng_2.png"
+    },
+    {
+      "name": "AI 智能·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_ai_zhi_neng_3.png"
+    },
+    {
+      "name": "AI 智能·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_ai_zhi_neng_4.png"
+    },
+    {
+      "name": "AList·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_alist_1.png"
+    },
+    {
+      "name": "AList·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_alist_2.png"
+    },
+    {
+      "name": "阿里云盘·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_a_li_yun_pan_style1.png"
+    },
+    {
+      "name": "阿里云盘·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_a_li_yun_pan_style2.png"
+    },
+    {
+      "name": "阿里云盘·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_a_li_yun_pan_style3.png"
+    },
+    {
+      "name": "阿里云盘·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_a_li_yun_pan_style4.png"
+    },
+    {
+      "name": "阿里云盘",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_a_li_yun_pan.png"
+    },
+    {
+      "name": "百度网盘·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_bai_du_wang_pan_style1.png"
+    },
+    {
+      "name": "百度网盘·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_bai_du_wang_pan_style2.png"
+    },
+    {
+      "name": "百度网盘·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_bai_du_wang_pan_style3.png"
+    },
+    {
+      "name": "百度网盘·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_bai_du_wang_pan_style4.png"
+    },
+    {
+      "name": "百度网盘·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_bai_du_wang_pan_1.png"
+    },
+    {
+      "name": "百度网盘·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_bai_du_wang_pan_2.png"
+    },
+    {
+      "name": "ChatGPT",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_chatgpt.png"
+    },
+    {
+      "name": "Dropbox",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_dropbox.png"
+    },
+    {
+      "name": "飞牛 fnOS",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_fei_niu_fnos.png"
+    },
+    {
+      "name": "Gemini·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_gemini_1.png"
+    },
+    {
+      "name": "Gemini·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_gemini_2.png"
+    },
+    {
+      "name": "Gemini·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_gemini_3.png"
+    },
+    {
+      "name": "Google Drive·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_google_drive_1.png"
+    },
+    {
+      "name": "Google Drive·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_google_drive_2.png"
+    },
+    {
+      "name": "Google 人机验证",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_google_ren_ji_yan_zheng.webp"
+    },
+    {
+      "name": "光鸭云盘·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_guang_ya_yun_pan_style1.png"
+    },
+    {
+      "name": "光鸭云盘·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_guang_ya_yun_pan_style2.png"
+    },
+    {
+      "name": "光鸭云盘·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_guang_ya_yun_pan_style3.png"
+    },
+    {
+      "name": "光鸭云盘·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_guang_ya_yun_pan_style4.png"
+    },
+    {
+      "name": "黄豆魔改·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_huang_dou_mo_gai_style1.png"
+    },
+    {
+      "name": "黄豆魔改·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_huang_dou_mo_gai_style2.png"
+    },
+    {
+      "name": "黄豆魔改·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_huang_dou_mo_gai_style3.png"
+    },
+    {
+      "name": "黄豆魔改·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_huang_dou_mo_gai_style4.png"
+    },
+    {
+      "name": "HY2·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_hy2_1.png"
+    },
+    {
+      "name": "HY2·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_hy2_2.png"
+    },
+    {
+      "name": "HY2·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_hy2_3.png"
+    },
+    {
+      "name": "坚果云",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_jian_guo_yun.png"
+    },
+    {
+      "name": "夸克网盘·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_kua_ke_wang_pan_style1.png"
+    },
+    {
+      "name": "夸克网盘·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_kua_ke_wang_pan_style2.png"
+    },
+    {
+      "name": "夸克网盘·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_kua_ke_wang_pan_style3.png"
+    },
+    {
+      "name": "夸克网盘·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_kua_ke_wang_pan_style4.png"
+    },
+    {
+      "name": "夸克网盘",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_kua_ke_wang_pan.png"
+    },
+    {
+      "name": "Nicegram",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_nicegram.png"
+    },
+    {
+      "name": "OneDrive·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_onedrive_1.png"
+    },
+    {
+      "name": "OneDrive·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_onedrive_2.png"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_openai.png"
+    },
+    {
+      "name": "OpenList·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_openlist_1.png"
+    },
+    {
+      "name": "OpenList·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_openlist_2.png"
+    },
+    {
+      "name": "OVH",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_ovh.png"
+    },
+    {
+      "name": "Potdot Group",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_potdot_group.jpg"
+    },
+    {
+      "name": "RevenueCat",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_revenuecat.png"
+    },
+    {
+      "name": "ScriptHub",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_scripthub.png"
+    },
+    {
+      "name": "SubStore",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_substore.png"
+    },
+    {
+      "name": "Synology 群晖·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_synology_qun_hui_1.png"
+    },
+    {
+      "name": "Synology 群晖·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_synology_qun_hui_2.png"
+    },
+    {
+      "name": "天翼云盘",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_tian_yi_yun_pan.png"
+    },
+    {
+      "name": "URL·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_url_1.png"
+    },
+    {
+      "name": "URL·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_url_2.png"
+    },
+    {
+      "name": "URL·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_url_3.png"
+    },
+    {
+      "name": "URL·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_url_4.png"
+    },
+    {
+      "name": "迅雷云盘·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_xun_lei_yun_pan_style1.png"
+    },
+    {
+      "name": "迅雷云盘·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_xun_lei_yun_pan_style2.png"
+    },
+    {
+      "name": "迅雷云盘·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_xun_lei_yun_pan_style3.png"
+    },
+    {
+      "name": "迅雷云盘·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_xun_lei_yun_pan_style4.png"
+    },
+    {
+      "name": "移动云盘·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_yi_dong_yun_pan_style1.png"
+    },
+    {
+      "name": "移动云盘·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_yi_dong_yun_pan_style2.png"
+    },
+    {
+      "name": "移动云盘·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_yi_dong_yun_pan_style3.png"
+    },
+    {
+      "name": "移动云盘·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_yi_dong_yun_pan_style4.png"
+    },
+    {
+      "name": "移动云盘",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_yi_dong_yun_pan.png"
+    }
+  ]
+}

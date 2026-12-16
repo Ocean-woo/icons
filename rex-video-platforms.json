@@ -1,0 +1,850 @@
+{
+  "name": "Rex·影视平台",
+  "description": "国内外影视平台与流媒体图标，共 211 个；整合自 Speedo、罐罐、ginibond、huangxd；2026-12-17",
+  "icons": [
+    {
+      "name": "1905电影网·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_1905_dian_ying_wang_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "1905电影网·珠光·经典蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_1905_dian_ying_wang_zhu_guang_jing_dian_lan.png"
+    },
+    {
+      "name": "1905电影网·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_1905_dian_ying_wang_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "1905电影网·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_1905_dian_ying_wang_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "1905电影网·透明·经典蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_1905_dian_ying_wang_tou_ming_jing_dian_lan.png"
+    },
+    {
+      "name": "1905电影网·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_1905_dian_ying_wang_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "1905电影网·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_1905_dian_ying_wang_chun_bai.png"
+    },
+    {
+      "name": "Abema·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_abema_1.png"
+    },
+    {
+      "name": "Abema·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_abema_2.png"
+    },
+    {
+      "name": "AcFun·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_acfun_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "AcFun·珠光·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_acfun_zhu_guang_jing_dian_hong.png"
+    },
+    {
+      "name": "AcFun·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_acfun_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "AcFun·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_acfun_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "AcFun·透明·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_acfun_tou_ming_jing_dian_hong.png"
+    },
+    {
+      "name": "AcFun·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_acfun_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "AcFun·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_acfun_chun_bai.png"
+    },
+    {
+      "name": "爱奇艺·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "爱奇艺·珠光·经典绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_zhu_guang_jing_dian_lv.png"
+    },
+    {
+      "name": "爱奇艺·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "爱奇艺·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "爱奇艺·透明·经典绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_tou_ming_jing_dian_lv.png"
+    },
+    {
+      "name": "爱奇艺·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "爱奇艺·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_chun_bai.png"
+    },
+    {
+      "name": "爱奇艺·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_style1.png"
+    },
+    {
+      "name": "爱奇艺·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_style2.png"
+    },
+    {
+      "name": "爱奇艺·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_style3.png"
+    },
+    {
+      "name": "爱奇艺·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_style4.png"
+    },
+    {
+      "name": "爱奇艺·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_1.png"
+    },
+    {
+      "name": "爱奇艺·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_2.png"
+    },
+    {
+      "name": "爱奇艺·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_3.jpg"
+    },
+    {
+      "name": "爱奇艺·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_4.png"
+    },
+    {
+      "name": "爱奇艺·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_ai_qi_yi_5.png"
+    },
+    {
+      "name": "AMC",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_amc.jpg"
+    },
+    {
+      "name": "AMC+",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_amcplus.png"
+    },
+    {
+      "name": "Apple TV+·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_apple_tvplus_1.png"
+    },
+    {
+      "name": "Apple TV+·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_apple_tvplus_2.png"
+    },
+    {
+      "name": "Apple TV+·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_apple_tvplus_3.png"
+    },
+    {
+      "name": "BBC",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_bbc.png"
+    },
+    {
+      "name": "BritBox",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_britbox.png"
+    },
+    {
+      "name": "B站·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_b_zhan_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "B站·珠光·经典粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_b_zhan_zhu_guang_jing_dian_fen.png"
+    },
+    {
+      "name": "B站·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_b_zhan_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "B站·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_b_zhan_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "B站·透明·经典粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_b_zhan_tou_ming_jing_dian_fen.png"
+    },
+    {
+      "name": "B站·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_b_zhan_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "B站·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_b_zhan_chun_bai.png"
+    },
+    {
+      "name": "B站·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_b_zhan_style1.png"
+    },
+    {
+      "name": "B站·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_b_zhan_style2.png"
+    },
+    {
+      "name": "B站·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_b_zhan_style3.png"
+    },
+    {
+      "name": "B站·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_b_zhan_style4.png"
+    },
+    {
+      "name": "B站·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_b_zhan_1.png"
+    },
+    {
+      "name": "B站·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_b_zhan_2.png"
+    },
+    {
+      "name": "CCTV·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_cctv_1.png"
+    },
+    {
+      "name": "CCTV·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_cctv_2.png"
+    },
+    {
+      "name": "Crunchyroll",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_crunchyroll.png"
+    },
+    {
+      "name": "Disney+",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_disneyplus.png"
+    },
+    {
+      "name": "FX",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_fx.png"
+    },
+    {
+      "name": "好看视频·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hao_kan_shi_pin_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "好看视频·珠光·经典多彩",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hao_kan_shi_pin_zhu_guang_jing_dian_duo_cai.png"
+    },
+    {
+      "name": "好看视频·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hao_kan_shi_pin_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "好看视频·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hao_kan_shi_pin_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "好看视频·透明·经典多彩",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hao_kan_shi_pin_tou_ming_jing_dian_duo_cai.png"
+    },
+    {
+      "name": "好看视频·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hao_kan_shi_pin_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "好看视频·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hao_kan_shi_pin_chun_bai.png"
+    },
+    {
+      "name": "HBO·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hbo_1.png"
+    },
+    {
+      "name": "HBO·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hbo_2.png"
+    },
+    {
+      "name": "HBO·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hbo_3.png"
+    },
+    {
+      "name": "HBO GO·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hbo_go_1.png"
+    },
+    {
+      "name": "HBO GO·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hbo_go_2.png"
+    },
+    {
+      "name": "HBO Max·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hbo_max_1.png"
+    },
+    {
+      "name": "HBO Max·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hbo_max_2.png"
+    },
+    {
+      "name": "HBO Max·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hbo_max_3.png"
+    },
+    {
+      "name": "HBO Max·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hbo_max_4.png"
+    },
+    {
+      "name": "Hulu",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hulu.png"
+    },
+    {
+      "name": "KKTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_kktv.png"
+    },
+    {
+      "name": "乐视视频·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_le_shi_shi_pin_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "乐视视频·珠光·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_le_shi_shi_pin_zhu_guang_jing_dian_hong.png"
+    },
+    {
+      "name": "乐视视频·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_le_shi_shi_pin_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "乐视视频·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_le_shi_shi_pin_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "乐视视频·透明·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_le_shi_shi_pin_tou_ming_jing_dian_hong.png"
+    },
+    {
+      "name": "乐视视频·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_le_shi_shi_pin_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "乐视视频·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_le_shi_shi_pin_chun_bai.png"
+    },
+    {
+      "name": "LINE TV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_line_tv.png"
+    },
+    {
+      "name": "芒果TV·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "芒果TV·珠光·经典橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_zhu_guang_jing_dian_cheng.png"
+    },
+    {
+      "name": "芒果TV·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "芒果TV·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "芒果TV·透明·经典橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_tou_ming_jing_dian_cheng.png"
+    },
+    {
+      "name": "芒果TV·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "芒果TV·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_chun_bai.png"
+    },
+    {
+      "name": "芒果TV·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_style1.png"
+    },
+    {
+      "name": "芒果TV·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_style2.png"
+    },
+    {
+      "name": "芒果TV·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_style3.png"
+    },
+    {
+      "name": "芒果TV·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_style4.png"
+    },
+    {
+      "name": "芒果TV·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_1.png"
+    },
+    {
+      "name": "芒果TV·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_2.png"
+    },
+    {
+      "name": "芒果TV·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_3.png"
+    },
+    {
+      "name": "芒果TV·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_4.jpg"
+    },
+    {
+      "name": "芒果TV·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mang_guo_tv_5.png"
+    },
+    {
+      "name": "咪咕视频·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mi_gu_shi_pin_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "咪咕视频·珠光·经典红蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mi_gu_shi_pin_zhu_guang_jing_dian_hong_lan.png"
+    },
+    {
+      "name": "咪咕视频·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mi_gu_shi_pin_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "咪咕视频·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mi_gu_shi_pin_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "咪咕视频·透明·经典红蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mi_gu_shi_pin_tou_ming_jing_dian_hong_lan.png"
+    },
+    {
+      "name": "咪咕视频·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mi_gu_shi_pin_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "咪咕视频·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mi_gu_shi_pin_chun_bai.png"
+    },
+    {
+      "name": "咪咕视频·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mi_gu_shi_pin_style1.png"
+    },
+    {
+      "name": "咪咕视频·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mi_gu_shi_pin_style2.png"
+    },
+    {
+      "name": "咪咕视频·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mi_gu_shi_pin_style3.png"
+    },
+    {
+      "name": "咪咕视频·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mi_gu_shi_pin_style4.png"
+    },
+    {
+      "name": "MUBI",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mubi.png"
+    },
+    {
+      "name": "Netflix·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_netflix_style1.png"
+    },
+    {
+      "name": "Netflix·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_netflix_style2.png"
+    },
+    {
+      "name": "Netflix·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_netflix_style3.png"
+    },
+    {
+      "name": "Netflix·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_netflix_style4.png"
+    },
+    {
+      "name": "Netflix·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_netflix_1.png"
+    },
+    {
+      "name": "Netflix·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_netflix_2.png"
+    },
+    {
+      "name": "Niconico·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_niconico_1.png"
+    },
+    {
+      "name": "Niconico·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_niconico_2.png"
+    },
+    {
+      "name": "Now TV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_now_tv.png"
+    },
+    {
+      "name": "Paramount+·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_paramountplus_1.png"
+    },
+    {
+      "name": "Paramount+·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_paramountplus_2.png"
+    },
+    {
+      "name": "Peacock·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_peacock_1.png"
+    },
+    {
+      "name": "Peacock·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_peacock_2.png"
+    },
+    {
+      "name": "Peacock·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_peacock_3.png"
+    },
+    {
+      "name": "Peacock·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_peacock_4.png"
+    },
+    {
+      "name": "Peacock·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_peacock_5.jpg"
+    },
+    {
+      "name": "Peacock·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_peacock_6.png"
+    },
+    {
+      "name": "Peacock·7",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_peacock_7.png"
+    },
+    {
+      "name": "Prime Video·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_prime_video_1.png"
+    },
+    {
+      "name": "Prime Video·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_prime_video_2.png"
+    },
+    {
+      "name": "Prime Video·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_prime_video_3.png"
+    },
+    {
+      "name": "Showtime",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_showtime.png"
+    },
+    {
+      "name": "Shudder",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_shudder.png"
+    },
+    {
+      "name": "搜狐视频·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_sou_hu_shi_pin_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "搜狐视频·珠光·经典黑红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_sou_hu_shi_pin_zhu_guang_jing_dian_hei_hong.png"
+    },
+    {
+      "name": "搜狐视频·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_sou_hu_shi_pin_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "搜狐视频·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_sou_hu_shi_pin_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "搜狐视频·透明·经典黑红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_sou_hu_shi_pin_tou_ming_jing_dian_hei_hong.png"
+    },
+    {
+      "name": "搜狐视频·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_sou_hu_shi_pin_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "搜狐视频·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_sou_hu_shi_pin_chun_bai.png"
+    },
+    {
+      "name": "Starz",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_starz.png"
+    },
+    {
+      "name": "腾讯视频·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "腾讯视频·珠光·经典蓝绿橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_zhu_guang_jing_dian_lan_lv_cheng.png"
+    },
+    {
+      "name": "腾讯视频·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "腾讯视频·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "腾讯视频·透明·经典蓝绿橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_tou_ming_jing_dian_lan_lv_cheng.png"
+    },
+    {
+      "name": "腾讯视频·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "腾讯视频·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_chun_bai.png"
+    },
+    {
+      "name": "腾讯视频·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_style1.png"
+    },
+    {
+      "name": "腾讯视频·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_style2.png"
+    },
+    {
+      "name": "腾讯视频·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_style3.png"
+    },
+    {
+      "name": "腾讯视频·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_style4.png"
+    },
+    {
+      "name": "腾讯视频·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_1.png"
+    },
+    {
+      "name": "腾讯视频·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_2.png"
+    },
+    {
+      "name": "腾讯视频·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_3.png"
+    },
+    {
+      "name": "腾讯视频·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_4.jpg"
+    },
+    {
+      "name": "腾讯视频·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_5.png"
+    },
+    {
+      "name": "腾讯视频·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_teng_xun_shi_pin_6.png"
+    },
+    {
+      "name": "TVB·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_tvb_1.png"
+    },
+    {
+      "name": "TVB·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_tvb_2.png"
+    },
+    {
+      "name": "TVB·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_tvb_3.png"
+    },
+    {
+      "name": "U-NEXT·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_u_next_1.png"
+    },
+    {
+      "name": "U-NEXT·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_u_next_2.png"
+    },
+    {
+      "name": "ViuTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_viutv.png"
+    },
+    {
+      "name": "央视频·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_pin_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "央视频·珠光·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_pin_zhu_guang_jing_dian_hong.png"
+    },
+    {
+      "name": "央视频·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_pin_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "央视频·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_pin_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "央视频·透明·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_pin_tou_ming_jing_dian_hong.png"
+    },
+    {
+      "name": "央视频·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_pin_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "央视频·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_pin_chun_bai.png"
+    },
+    {
+      "name": "央视频·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_pin_style1.png"
+    },
+    {
+      "name": "央视频·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_pin_style2.png"
+    },
+    {
+      "name": "央视频·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_pin_style3.png"
+    },
+    {
+      "name": "央视频·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_pin_style4.png"
+    },
+    {
+      "name": "央视网·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_wang_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "央视网·珠光·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_wang_zhu_guang_jing_dian_hong.png"
+    },
+    {
+      "name": "央视网·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_wang_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "央视网·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_wang_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "央视网·透明·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_wang_tou_ming_jing_dian_hong.png"
+    },
+    {
+      "name": "央视网·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_wang_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "央视网·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_yang_shi_wang_chun_bai.png"
+    },
+    {
+      "name": "优酷·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_you_ku_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "优酷·珠光·经典蓝橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_you_ku_zhu_guang_jing_dian_lan_cheng.png"
+    },
+    {
+      "name": "优酷·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_you_ku_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "优酷·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_you_ku_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "优酷·透明·经典蓝橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_you_ku_tou_ming_jing_dian_lan_cheng.png"
+    },
+    {
+      "name": "优酷·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_you_ku_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "优酷·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_you_ku_chun_bai.png"
+    },
+    {
+      "name": "优酷·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_you_ku_style1.png"
+    },
+    {
+      "name": "优酷·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_you_ku_style2.png"
+    },
+    {
+      "name": "优酷·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_you_ku_style3.png"
+    },
+    {
+      "name": "优酷·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_you_ku_style4.png"
+    },
+    {
+      "name": "优酷·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_you_ku_1.jpg"
+    },
+    {
+      "name": "优酷·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_you_ku_2.png"
+    },
+    {
+      "name": "YouTube·珠光·冰青蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_zhu_guang_bing_qing_lan.png"
+    },
+    {
+      "name": "YouTube·珠光·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_zhu_guang_jing_dian_hong.png"
+    },
+    {
+      "name": "YouTube·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "YouTube·透明·冰青蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_tou_ming_bing_qing_lan.png"
+    },
+    {
+      "name": "YouTube·透明·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_tou_ming_jing_dian_hong.png"
+    },
+    {
+      "name": "YouTube·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "YouTube·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_chun_bai.png"
+    },
+    {
+      "name": "YouTube·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_style1.png"
+    },
+    {
+      "name": "YouTube·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_style2.png"
+    },
+    {
+      "name": "YouTube·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_style3.png"
+    },
+    {
+      "name": "YouTube·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_style4.png"
+    },
+    {
+      "name": "YouTube·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_1.png"
+    },
+    {
+      "name": "YouTube·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_2.png"
+    },
+    {
+      "name": "YouTube·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_3.png"
+    },
+    {
+      "name": "中国广电",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_zhong_guo_guang_dian.jpg"
+    }
+  ]
+}
