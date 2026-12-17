@@ -1,6 +1,6 @@
 {
   "name": "Rex·音乐与音源",
-  "description": "音乐平台与音源图标，共 139 个；整合自 Speedo、罐罐；2026-12-17",
+  "description": "音乐平台与音源图标，共 182 个；整合自 Speedo、罐罐；2026-12-17；2026-12-17 新增 43 个主流音乐平台",
   "icons": [
     {
       "name": "Apple Music·珠光·晴空蓝",
@@ -557,6 +557,178 @@
     {
       "name": "YouTube Music·纯白",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_youtube_music_chun_bai.png"
+    },
+    {
+      "name": "唱吧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_changba.png"
+    },
+    {
+      "name": "全民K歌",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_quan_min_k_ge.png"
+    },
+    {
+      "name": "华为音乐",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_huawei_music.png"
+    },
+    {
+      "name": "小米音乐",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_xiaomi_music.png"
+    },
+    {
+      "name": "豆瓣FM",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_douban_fm.png"
+    },
+    {
+      "name": "5sing",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_5sing.png"
+    },
+    {
+      "name": "街声 StreetVoice",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_streetvoice.png"
+    },
+    {
+      "name": "KKBOX",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_kkbox.png"
+    },
+    {
+      "name": "JOOX",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_joox.png"
+    },
+    {
+      "name": "MOOV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_moov.png"
+    },
+    {
+      "name": "Amazon Music",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_amazon_music.png"
+    },
+    {
+      "name": "TIDAL",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_tidal.png"
+    },
+    {
+      "name": "Deezer",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_deezer.png"
+    },
+    {
+      "name": "Qobuz",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qobuz.png"
+    },
+    {
+      "name": "SoundCloud",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_soundcloud.png"
+    },
+    {
+      "name": "Bandcamp",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_bandcamp.png"
+    },
+    {
+      "name": "Pandora",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_pandora.png"
+    },
+    {
+      "name": "iHeartRadio",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_iheartradio.png"
+    },
+    {
+      "name": "TuneIn",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_tunein.png"
+    },
+    {
+      "name": "Napster",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_napster.png"
+    },
+    {
+      "name": "Audiomack",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_audiomack.png"
+    },
+    {
+      "name": "Mixcloud",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mixcloud.png"
+    },
+    {
+      "name": "Shazam",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_shazam.png"
+    },
+    {
+      "name": "Last.fm",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_lastfm.png"
+    },
+    {
+      "name": "Roon",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_roon.png"
+    },
+    {
+      "name": "Plexamp",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_plexamp.png"
+    },
+    {
+      "name": "Navidrome",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_navidrome.png"
+    },
+    {
+      "name": "Symfonium",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_symfonium.png"
+    },
+    {
+      "name": "Anghami",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_anghami.png"
+    },
+    {
+      "name": "JioSaavn",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_jiosaavn.png"
+    },
+    {
+      "name": "Gaana",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_gaana.png"
+    },
+    {
+      "name": "LINE MUSIC",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_line_music.png"
+    },
+    {
+      "name": "AWA",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_awa.png"
+    },
+    {
+      "name": "レコチョク RecoChoku",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_recochoku.png"
+    },
+    {
+      "name": "mora",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mora.png"
+    },
+    {
+      "name": "Rakuten Music",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_rakuten_music.png"
+    },
+    {
+      "name": "dヒッツ",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_dhits.png"
+    },
+    {
+      "name": "OTOTOY",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ototoy.png"
+    },
+    {
+      "name": "Melon",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_melon.png"
+    },
+    {
+      "name": "Genie Music",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_genie_music.png"
+    },
+    {
+      "name": "Bugs!",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_bugs.png"
+    },
+    {
+      "name": "FLO",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_flo.png"
+    },
+    {
+      "name": "VIBE",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_vibe.png"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Rex·播放器",
-  "description": "Rex、Emby、Jellyfin、Plex、APTV、Infuse 等播放器图标，共 29 个；整合自 罐罐、sooyaaabo、ginibond、huangxd；2026-12-17",
+  "description": "Rex、Emby、Jellyfin、Plex、APTV、Infuse、VidHub、SenPlayer 等播放器图标，共 57 个；整合自 罐罐、sooyaaabo、ginibond、huangxd，新增 28 个官方播放器图标；2026-12-17",
   "icons": [
     {
       "name": "APTV·样式1",
@@ -117,6 +117,118 @@
     {
       "name": "Rex·样式4",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_rex_style4.png"
+    },
+    {
+      "name": "VidHub",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_vidhub.png"
+    },
+    {
+      "name": "SenPlayer",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_senplayer.png"
+    },
+    {
+      "name": "nPlayer",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_nplayer.png"
+    },
+    {
+      "name": "网易爆米花 Filmly",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_netease_baomihua.png"
+    },
+    {
+      "name": "飞牛播放器",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_feiniu_player.png"
+    },
+    {
+      "name": "Conflux",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_conflux.png"
+    },
+    {
+      "name": "OmniPlayer",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_omniplayer.png"
+    },
+    {
+      "name": "AfuseKt",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_afusekt.png"
+    },
+    {
+      "name": "Swiftfin",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_swiftfin.png"
+    },
+    {
+      "name": "Streamyfin",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_streamyfin.png"
+    },
+    {
+      "name": "Moonfin",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_moonfin.png"
+    },
+    {
+      "name": "Lenna",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_lenna.png"
+    },
+    {
+      "name": "iPlay",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_iplay.png"
+    },
+    {
+      "name": "zFuse",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_zfuse.png"
+    },
+    {
+      "name": "1K播放器",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_1kplayer.png"
+    },
+    {
+      "name": "VLC",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_vlc.png"
+    },
+    {
+      "name": "KMPlayer",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_kmplayer.png"
+    },
+    {
+      "name": "Outplayer",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_outplayer.png"
+    },
+    {
+      "name": "UHF",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_uhf.png"
+    },
+    {
+      "name": "iPlayTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_iplaytv.png"
+    },
+    {
+      "name": "IPTVX",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_iptvx.png"
+    },
+    {
+      "name": "极空间",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_zspace.png"
+    },
+    {
+      "name": "绿联云",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_ugreen_cloud.png"
+    },
+    {
+      "name": "DS video 群晖",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_ds_video.png"
+    },
+    {
+      "name": "Kodi",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_kodi.png"
+    },
+    {
+      "name": "Stremio",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_stremio.png"
+    },
+    {
+      "name": "Findroid",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_findroid.png"
+    },
+    {
+      "name": "Fladder",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_fladder.png"
     }
   ]
 }

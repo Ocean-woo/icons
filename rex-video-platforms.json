@@ -1,6 +1,6 @@
 {
   "name": "Rex·影视平台",
-  "description": "国内外影视平台与流媒体图标，共 211 个；整合自 Speedo、罐罐、ginibond、huangxd；2026-12-17",
+  "description": "国内外影视平台与流媒体图标，共 261 个；整合自 Speedo、罐罐、ginibond、huangxd，新增海外平台 50 个；2026-12-17",
   "icons": [
     {
       "name": "1905电影网·珠光·晴空蓝",
@@ -845,6 +845,206 @@
     {
       "name": "中国广电",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_zhong_guo_guang_dian.jpg"
+    },
+    {
+      "name": "HIDIVE",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hidive.png"
+    },
+    {
+      "name": "Tubi",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_tubi.png"
+    },
+    {
+      "name": "Pluto TV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_pluto_tv.png"
+    },
+    {
+      "name": "The Roku Channel",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_roku_channel.png"
+    },
+    {
+      "name": "Amazon Freevee",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_freevee.png"
+    },
+    {
+      "name": "MGM+",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mgm_plus.png"
+    },
+    {
+      "name": "The Criterion Channel",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_criterion_channel.png"
+    },
+    {
+      "name": "CuriosityStream",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_curiositystream.png"
+    },
+    {
+      "name": "Nebula",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_nebula.png"
+    },
+    {
+      "name": "Dropout",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_dropout.png"
+    },
+    {
+      "name": "Kanopy",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_kanopy.png"
+    },
+    {
+      "name": "Vimeo",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_vimeo.png"
+    },
+    {
+      "name": "Dailymotion",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_dailymotion.png"
+    },
+    {
+      "name": "YouTube TV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_youtube_tv.png"
+    },
+    {
+      "name": "Fubo",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_fubo.png"
+    },
+    {
+      "name": "Sling TV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_sling_tv.png"
+    },
+    {
+      "name": "DAZN",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_dazn.png"
+    },
+    {
+      "name": "ESPN+",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_espn_plus.png"
+    },
+    {
+      "name": "discovery+",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_discovery_plus.png"
+    },
+    {
+      "name": "Acorn TV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_acorn_tv.png"
+    },
+    {
+      "name": "Rakuten Viki",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_viki.png"
+    },
+    {
+      "name": "KOCOWA+",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_kocowa.png"
+    },
+    {
+      "name": "BBC iPlayer",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_bbc_iplayer.png"
+    },
+    {
+      "name": "ITVX",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_itvx.png"
+    },
+    {
+      "name": "Channel 4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_channel4.png"
+    },
+    {
+      "name": "Sky Go",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_sky_go.png"
+    },
+    {
+      "name": "Canal+",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_canal_plus.png"
+    },
+    {
+      "name": "ARTE",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_arte.png"
+    },
+    {
+      "name": "Viaplay",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_viaplay.png"
+    },
+    {
+      "name": "TVer",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_tver.png"
+    },
+    {
+      "name": "dアニメストア",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_danime_store.png"
+    },
+    {
+      "name": "Lemino",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_lemino.png"
+    },
+    {
+      "name": "FOD",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_fod.png"
+    },
+    {
+      "name": "TELASA",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_telasa.png"
+    },
+    {
+      "name": "DMM TV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_dmm_tv.png"
+    },
+    {
+      "name": "TVING",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_tving.png"
+    },
+    {
+      "name": "Wavve",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_wavve.png"
+    },
+    {
+      "name": "Coupang Play",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_coupang_play.png"
+    },
+    {
+      "name": "Watcha",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_watcha.png"
+    },
+    {
+      "name": "SOOP",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_soop.png"
+    },
+    {
+      "name": "CHZZK",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_chzzk.png"
+    },
+    {
+      "name": "Viu",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_viu.png"
+    },
+    {
+      "name": "friDay 影音",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_friday_video.png"
+    },
+    {
+      "name": "MyVideo",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_myvideo.png"
+    },
+    {
+      "name": "Hami Video",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_hami_video.png"
+    },
+    {
+      "name": "CATCHPLAY+",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_catchplay.png"
+    },
+    {
+      "name": "巴哈姆特动画疯",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_bahamut_anime.png"
+    },
+    {
+      "name": "WeTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_wetv.png"
+    },
+    {
+      "name": "mewatch",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_mewatch.png"
+    },
+    {
+      "name": "JioHotstar",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_jiohotstar.png"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Rex·短视频与直播",
-  "description": "短视频、短剧与直播平台图标，共 75 个；整合自 Speedo、罐罐、ginibond；2026-12-17",
+  "description": "短视频、短剧与直播平台图标，共 101 个；整合自 Speedo、罐罐、ginibond，新增短剧平台 26 个；2026-12-17",
   "icons": [
     {
       "name": "抖音·珠光·冰川青",
@@ -301,6 +301,110 @@
     {
       "name": "直播·样式4",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_zhi_bo_style4.png"
+    },
+    {
+      "name": "河马剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hema.png"
+    },
+    {
+      "name": "星芽短剧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_vod_xing_ya_duan_ju.png"
+    },
+    {
+      "name": "喜番短剧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_xifan.png"
+    },
+    {
+      "name": "繁花剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_fanhua.png"
+    },
+    {
+      "name": "九州短剧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_jiuzhou.png"
+    },
+    {
+      "name": "麦萌短剧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_maimeng.png"
+    },
+    {
+      "name": "麦芽短剧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_maiya.png"
+    },
+    {
+      "name": "好看免费短剧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_haokan.png"
+    },
+    {
+      "name": "山海短剧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_shanhai.png"
+    },
+    {
+      "name": "碎片剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_suipian.png"
+    },
+    {
+      "name": "心动短剧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_xindong.png"
+    },
+    {
+      "name": "七猫短剧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_qimao.png"
+    },
+    {
+      "name": "大芒短剧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_damang.png"
+    },
+    {
+      "name": "DramaBox",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dramabox.png"
+    },
+    {
+      "name": "DramaWave",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dramawave.png"
+    },
+    {
+      "name": "FlexTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_flextv.png"
+    },
+    {
+      "name": "FlickReels",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_flickreels.png"
+    },
+    {
+      "name": "GoodShort",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_goodshort.png"
+    },
+    {
+      "name": "Kalos TV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_kalos.png"
+    },
+    {
+      "name": "MoboReels",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_moboreels.png"
+    },
+    {
+      "name": "My Drama",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_mydrama.png"
+    },
+    {
+      "name": "NetShort",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_netshort.png"
+    },
+    {
+      "name": "ReelShort",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_reelshort.png"
+    },
+    {
+      "name": "Sereal+",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_sereal.png"
+    },
+    {
+      "name": "ShortMax",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_shortmax.png"
+    },
+    {
+      "name": "StardustTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_stardust.png"
     }
   ]
 }
