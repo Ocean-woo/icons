@@ -1,0 +1,58 @@
+{
+  "name": "Rex·国产剧场",
+  "description": "国产剧场与制片厂牌透明图标，共 13 个：爱奇艺、优酷、腾讯视频剧场及正午阳光；2026-12-17",
+  "icons": [
+    {
+      "name": "迷雾剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_miwu_juchang.png"
+    },
+    {
+      "name": "恋恋剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_theater_lianlian.png"
+    },
+    {
+      "name": "小逗剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_xiaodou_juchang.png"
+    },
+    {
+      "name": "大家剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_theater_dajia.png"
+    },
+    {
+      "name": "微尘剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_theater_weichen.png"
+    },
+    {
+      "name": "白夜剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_baiye_juchang.png"
+    },
+    {
+      "name": "生花剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_theater_shenghua.png"
+    },
+    {
+      "name": "悬疑剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_theater_xuanyi.png"
+    },
+    {
+      "name": "X剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_x_juchang.png"
+    },
+    {
+      "name": "十分剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_theater_shifen.png"
+    },
+    {
+      "name": "板凳单元",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_theater_bandeng.png"
+    },
+    {
+      "name": "萤火单元",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_theater_yinghuo.png"
+    },
+    {
+      "name": "正午阳光",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_theater_zhengwuyangguang.png"
+    }
+  ]
+}
