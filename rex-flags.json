@@ -1,0 +1,1066 @@
+{
+  "name": "Rex·世界国旗",
+  "description": "全世界国家与地区官方国旗透明图标（512×512 RGBA）",
+  "icons": [
+    {
+      "name": "中国",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cn.png"
+    },
+    {
+      "name": "中国香港",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_hk.png"
+    },
+    {
+      "name": "中国澳门",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mo.png"
+    },
+    {
+      "name": "中国台湾",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_tw.png"
+    },
+    {
+      "name": "日本",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_jp.png"
+    },
+    {
+      "name": "韩国",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_kr.png"
+    },
+    {
+      "name": "美国",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_us.png"
+    },
+    {
+      "name": "英国",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gb.png"
+    },
+    {
+      "name": "法国",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_fr.png"
+    },
+    {
+      "name": "德国",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_de.png"
+    },
+    {
+      "name": "加拿大",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ca.png"
+    },
+    {
+      "name": "澳大利亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_au.png"
+    },
+    {
+      "name": "新西兰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_nz.png"
+    },
+    {
+      "name": "俄罗斯",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ru.png"
+    },
+    {
+      "name": "新加坡",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sg.png"
+    },
+    {
+      "name": "马来西亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_my.png"
+    },
+    {
+      "name": "泰国",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_th.png"
+    },
+    {
+      "name": "印度",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_in.png"
+    },
+    {
+      "name": "意大利",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_it.png"
+    },
+    {
+      "name": "西班牙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_es.png"
+    },
+    {
+      "name": "荷兰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_nl.png"
+    },
+    {
+      "name": "瑞典",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_se.png"
+    },
+    {
+      "name": "挪威",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_no.png"
+    },
+    {
+      "name": "丹麦",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_dk.png"
+    },
+    {
+      "name": "芬兰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_fi.png"
+    },
+    {
+      "name": "瑞士",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ch.png"
+    },
+    {
+      "name": "比利时",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_be.png"
+    },
+    {
+      "name": "奥地利",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_at.png"
+    },
+    {
+      "name": "波兰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_pl.png"
+    },
+    {
+      "name": "爱尔兰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ie.png"
+    },
+    {
+      "name": "葡萄牙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_pt.png"
+    },
+    {
+      "name": "希腊",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gr.png"
+    },
+    {
+      "name": "土耳其",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_tr.png"
+    },
+    {
+      "name": "巴西",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_br.png"
+    },
+    {
+      "name": "墨西哥",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mx.png"
+    },
+    {
+      "name": "阿根廷",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ar.png"
+    },
+    {
+      "name": "智利",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cl.png"
+    },
+    {
+      "name": "哥伦比亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_co.png"
+    },
+    {
+      "name": "沙特阿拉伯",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sa.png"
+    },
+    {
+      "name": "阿联酋",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ae.png"
+    },
+    {
+      "name": "以色列",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_il.png"
+    },
+    {
+      "name": "埃及",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_eg.png"
+    },
+    {
+      "name": "南非",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_za.png"
+    },
+    {
+      "name": "乌克兰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ua.png"
+    },
+    {
+      "name": "越南",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_vn.png"
+    },
+    {
+      "name": "菲律宾",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ph.png"
+    },
+    {
+      "name": "印度尼西亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_id.png"
+    },
+    {
+      "name": "朝鲜",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_kp.png"
+    },
+    {
+      "name": "欧盟",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_eu.png"
+    },
+    {
+      "name": "联合国",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_un.png"
+    },
+    {
+      "name": "非洲联盟",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_au_org.png"
+    },
+    {
+      "name": "东盟",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_asean.png"
+    },
+    {
+      "name": "亚洲",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_continent_asia.png"
+    },
+    {
+      "name": "欧洲",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_continent_europe.png"
+    },
+    {
+      "name": "非洲",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_continent_africa.png"
+    },
+    {
+      "name": "北美洲",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_continent_north_america.png"
+    },
+    {
+      "name": "南美洲",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_continent_south_america.png"
+    },
+    {
+      "name": "大洋洲",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_continent_oceania.png"
+    },
+    {
+      "name": "南极洲·轮廓",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_continent_antarctica.png"
+    },
+    {
+      "name": "阿尔巴尼亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_al.png"
+    },
+    {
+      "name": "阿尔及利亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_dz.png"
+    },
+    {
+      "name": "阿富汗",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_af.png"
+    },
+    {
+      "name": "阿鲁巴",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_aw.png"
+    },
+    {
+      "name": "阿曼",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_om.png"
+    },
+    {
+      "name": "阿塞拜疆",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_az.png"
+    },
+    {
+      "name": "埃塞俄比亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_et.png"
+    },
+    {
+      "name": "爱沙尼亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ee.png"
+    },
+    {
+      "name": "安道尔",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ad.png"
+    },
+    {
+      "name": "安哥拉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ao.png"
+    },
+    {
+      "name": "安圭拉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ai.png"
+    },
+    {
+      "name": "安提瓜和巴布达",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ag.png"
+    },
+    {
+      "name": "奥兰群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ax.png"
+    },
+    {
+      "name": "巴巴多斯",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bb.png"
+    },
+    {
+      "name": "巴布亚新几内亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_pg.png"
+    },
+    {
+      "name": "巴哈马",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bs.png"
+    },
+    {
+      "name": "巴基斯坦",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_pk.png"
+    },
+    {
+      "name": "巴拉圭",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_py.png"
+    },
+    {
+      "name": "巴勒斯坦",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ps.png"
+    },
+    {
+      "name": "巴林",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bh.png"
+    },
+    {
+      "name": "巴拿马",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_pa.png"
+    },
+    {
+      "name": "白俄罗斯",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_by.png"
+    },
+    {
+      "name": "百慕大",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bm.png"
+    },
+    {
+      "name": "保加利亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bg.png"
+    },
+    {
+      "name": "北爱尔兰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gb_nir.png"
+    },
+    {
+      "name": "北马里亚纳群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mp.png"
+    },
+    {
+      "name": "北马其顿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mk.png"
+    },
+    {
+      "name": "贝宁",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bj.png"
+    },
+    {
+      "name": "秘鲁",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_pe.png"
+    },
+    {
+      "name": "冰岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_is.png"
+    },
+    {
+      "name": "博茨瓦纳",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bw.png"
+    },
+    {
+      "name": "波多黎各",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_pr.png"
+    },
+    {
+      "name": "玻利维亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bo.png"
+    },
+    {
+      "name": "伯利兹",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bz.png"
+    },
+    {
+      "name": "波斯尼亚和黑塞哥维那",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ba.png"
+    },
+    {
+      "name": "不丹",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bt.png"
+    },
+    {
+      "name": "布基纳法索",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bf.png"
+    },
+    {
+      "name": "布隆迪",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bi.png"
+    },
+    {
+      "name": "布韦岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bv.png"
+    },
+    {
+      "name": "赤道几内亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gq.png"
+    },
+    {
+      "name": "东帝汶",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_tl.png"
+    },
+    {
+      "name": "多哥",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_tg.png"
+    },
+    {
+      "name": "多米尼加共和国",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_do.png"
+    },
+    {
+      "name": "多米尼克",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_dm.png"
+    },
+    {
+      "name": "厄瓜多尔",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ec.png"
+    },
+    {
+      "name": "厄立特里亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_er.png"
+    },
+    {
+      "name": "法罗群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_fo.png"
+    },
+    {
+      "name": "法属波利尼西亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_pf.png"
+    },
+    {
+      "name": "法属圭亚那",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gf.png"
+    },
+    {
+      "name": "法属南部领地",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_tf.png"
+    },
+    {
+      "name": "法属圣马丁",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mf.png"
+    },
+    {
+      "name": "梵蒂冈",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_va.png"
+    },
+    {
+      "name": "斐济",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_fj.png"
+    },
+    {
+      "name": "佛得角",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cv.png"
+    },
+    {
+      "name": "福克兰群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_fk.png"
+    },
+    {
+      "name": "冈比亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gm.png"
+    },
+    {
+      "name": "刚果（布）",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cg.png"
+    },
+    {
+      "name": "刚果（金）",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cd.png"
+    },
+    {
+      "name": "格林纳达",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gd.png"
+    },
+    {
+      "name": "格陵兰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gl.png"
+    },
+    {
+      "name": "格鲁吉亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ge.png"
+    },
+    {
+      "name": "哥斯达黎加",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cr.png"
+    },
+    {
+      "name": "根西岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gg.png"
+    },
+    {
+      "name": "古巴",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cu.png"
+    },
+    {
+      "name": "瓜德罗普",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gp.png"
+    },
+    {
+      "name": "关岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gu.png"
+    },
+    {
+      "name": "圭亚那",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gy.png"
+    },
+    {
+      "name": "哈萨克斯坦",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_kz.png"
+    },
+    {
+      "name": "海地",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ht.png"
+    },
+    {
+      "name": "赫德岛和麦克唐纳群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_hm.png"
+    },
+    {
+      "name": "荷属加勒比区",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bq.png"
+    },
+    {
+      "name": "荷属圣马丁",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sx.png"
+    },
+    {
+      "name": "黑山",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_me.png"
+    },
+    {
+      "name": "洪都拉斯",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_hn.png"
+    },
+    {
+      "name": "吉布提",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_dj.png"
+    },
+    {
+      "name": "吉尔吉斯斯坦",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_kg.png"
+    },
+    {
+      "name": "基里巴斯",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ki.png"
+    },
+    {
+      "name": "几内亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gn.png"
+    },
+    {
+      "name": "几内亚比绍",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gw.png"
+    },
+    {
+      "name": "加纳",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gh.png"
+    },
+    {
+      "name": "加蓬",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ga.png"
+    },
+    {
+      "name": "柬埔寨",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_kh.png"
+    },
+    {
+      "name": "捷克",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cz.png"
+    },
+    {
+      "name": "津巴布韦",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_zw.png"
+    },
+    {
+      "name": "喀麦隆",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cm.png"
+    },
+    {
+      "name": "卡塔尔",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_qa.png"
+    },
+    {
+      "name": "开曼群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ky.png"
+    },
+    {
+      "name": "科科斯（基林）群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cc.png"
+    },
+    {
+      "name": "克罗地亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_hr.png"
+    },
+    {
+      "name": "科摩罗",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_km.png"
+    },
+    {
+      "name": "科索沃",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_xk.png"
+    },
+    {
+      "name": "科特迪瓦",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ci.png"
+    },
+    {
+      "name": "科威特",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_kw.png"
+    },
+    {
+      "name": "肯尼亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ke.png"
+    },
+    {
+      "name": "库克群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ck.png"
+    },
+    {
+      "name": "库拉索",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cw.png"
+    },
+    {
+      "name": "拉脱维亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_lv.png"
+    },
+    {
+      "name": "莱索托",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ls.png"
+    },
+    {
+      "name": "老挝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_la.png"
+    },
+    {
+      "name": "黎巴嫩",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_lb.png"
+    },
+    {
+      "name": "利比里亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_lr.png"
+    },
+    {
+      "name": "利比亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ly.png"
+    },
+    {
+      "name": "立陶宛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_lt.png"
+    },
+    {
+      "name": "列支敦士登",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_li.png"
+    },
+    {
+      "name": "留尼汪",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_re.png"
+    },
+    {
+      "name": "卢森堡",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_lu.png"
+    },
+    {
+      "name": "卢旺达",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_rw.png"
+    },
+    {
+      "name": "罗马尼亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ro.png"
+    },
+    {
+      "name": "马达加斯加",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mg.png"
+    },
+    {
+      "name": "马恩岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_im.png"
+    },
+    {
+      "name": "马尔代夫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mv.png"
+    },
+    {
+      "name": "马耳他",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mt.png"
+    },
+    {
+      "name": "马拉维",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mw.png"
+    },
+    {
+      "name": "马里",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ml.png"
+    },
+    {
+      "name": "马绍尔群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mh.png"
+    },
+    {
+      "name": "马提尼克",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mq.png"
+    },
+    {
+      "name": "马约特",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_yt.png"
+    },
+    {
+      "name": "毛里求斯",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mu.png"
+    },
+    {
+      "name": "毛里塔尼亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mr.png"
+    },
+    {
+      "name": "美国本土外小岛屿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_um.png"
+    },
+    {
+      "name": "美属萨摩亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_as.png"
+    },
+    {
+      "name": "美属维尔京群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_vi.png"
+    },
+    {
+      "name": "蒙古",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mn.png"
+    },
+    {
+      "name": "孟加拉国",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bd.png"
+    },
+    {
+      "name": "蒙特塞拉特",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ms.png"
+    },
+    {
+      "name": "密克罗尼西亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_fm.png"
+    },
+    {
+      "name": "缅甸",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mm.png"
+    },
+    {
+      "name": "摩尔多瓦",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_md.png"
+    },
+    {
+      "name": "摩洛哥",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ma.png"
+    },
+    {
+      "name": "摩纳哥",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mc.png"
+    },
+    {
+      "name": "莫桑比克",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_mz.png"
+    },
+    {
+      "name": "纳米比亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_na.png"
+    },
+    {
+      "name": "南极洲",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_aq.png"
+    },
+    {
+      "name": "南乔治亚和南桑威奇群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gs.png"
+    },
+    {
+      "name": "南苏丹",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ss.png"
+    },
+    {
+      "name": "瑙鲁",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_nr.png"
+    },
+    {
+      "name": "尼加拉瓜",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ni.png"
+    },
+    {
+      "name": "尼泊尔",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_np.png"
+    },
+    {
+      "name": "尼日尔",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ne.png"
+    },
+    {
+      "name": "尼日利亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ng.png"
+    },
+    {
+      "name": "纽埃",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_nu.png"
+    },
+    {
+      "name": "诺福克岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_nf.png"
+    },
+    {
+      "name": "帕劳",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_pw.png"
+    },
+    {
+      "name": "皮特凯恩群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_pn.png"
+    },
+    {
+      "name": "萨尔瓦多",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sv.png"
+    },
+    {
+      "name": "萨摩亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ws.png"
+    },
+    {
+      "name": "塞尔维亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_rs.png"
+    },
+    {
+      "name": "塞拉利昂",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sl.png"
+    },
+    {
+      "name": "塞内加尔",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sn.png"
+    },
+    {
+      "name": "塞浦路斯",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cy.png"
+    },
+    {
+      "name": "塞舌尔",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sc.png"
+    },
+    {
+      "name": "圣巴泰勒米",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bl.png"
+    },
+    {
+      "name": "圣诞岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cx.png"
+    },
+    {
+      "name": "圣多美和普林西比",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_st.png"
+    },
+    {
+      "name": "圣赫勒拿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sh.png"
+    },
+    {
+      "name": "圣基茨和尼维斯",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_kn.png"
+    },
+    {
+      "name": "圣卢西亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_lc.png"
+    },
+    {
+      "name": "圣马力诺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sm.png"
+    },
+    {
+      "name": "圣皮埃尔和密克隆群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_pm.png"
+    },
+    {
+      "name": "圣文森特和格林纳丁斯",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_vc.png"
+    },
+    {
+      "name": "斯里兰卡",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_lk.png"
+    },
+    {
+      "name": "斯洛伐克",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sk.png"
+    },
+    {
+      "name": "斯洛文尼亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_si.png"
+    },
+    {
+      "name": "斯瓦尔巴和扬马延",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sj.png"
+    },
+    {
+      "name": "斯威士兰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sz.png"
+    },
+    {
+      "name": "苏丹",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sd.png"
+    },
+    {
+      "name": "苏格兰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gb_sct.png"
+    },
+    {
+      "name": "苏里南",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sr.png"
+    },
+    {
+      "name": "所罗门群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sb.png"
+    },
+    {
+      "name": "索马里",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_so.png"
+    },
+    {
+      "name": "塔吉克斯坦",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_tj.png"
+    },
+    {
+      "name": "坦桑尼亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_tz.png"
+    },
+    {
+      "name": "汤加",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_to.png"
+    },
+    {
+      "name": "特克斯和凯科斯群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_tc.png"
+    },
+    {
+      "name": "特立尼达和多巴哥",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_tt.png"
+    },
+    {
+      "name": "土库曼斯坦",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_tm.png"
+    },
+    {
+      "name": "突尼斯",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_tn.png"
+    },
+    {
+      "name": "图瓦卢",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_tv.png"
+    },
+    {
+      "name": "托克劳",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_tk.png"
+    },
+    {
+      "name": "瓦利斯和富图纳",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_wf.png"
+    },
+    {
+      "name": "瓦努阿图",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_vu.png"
+    },
+    {
+      "name": "危地马拉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gt.png"
+    },
+    {
+      "name": "威尔士",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gb_wls.png"
+    },
+    {
+      "name": "委内瑞拉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ve.png"
+    },
+    {
+      "name": "文莱",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_bn.png"
+    },
+    {
+      "name": "乌干达",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ug.png"
+    },
+    {
+      "name": "乌拉圭",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_uy.png"
+    },
+    {
+      "name": "乌兹别克斯坦",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_uz.png"
+    },
+    {
+      "name": "西撒哈拉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_eh.png"
+    },
+    {
+      "name": "新喀里多尼亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_nc.png"
+    },
+    {
+      "name": "匈牙利",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_hu.png"
+    },
+    {
+      "name": "叙利亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_sy.png"
+    },
+    {
+      "name": "牙买加",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_jm.png"
+    },
+    {
+      "name": "亚美尼亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_am.png"
+    },
+    {
+      "name": "也门",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ye.png"
+    },
+    {
+      "name": "伊拉克",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_iq.png"
+    },
+    {
+      "name": "伊朗",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_ir.png"
+    },
+    {
+      "name": "英格兰",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gb_eng.png"
+    },
+    {
+      "name": "英属维尔京群岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_vg.png"
+    },
+    {
+      "name": "英属印度洋领地",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_io.png"
+    },
+    {
+      "name": "约旦",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_jo.png"
+    },
+    {
+      "name": "赞比亚",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_zm.png"
+    },
+    {
+      "name": "泽西岛",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_je.png"
+    },
+    {
+      "name": "乍得",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_td.png"
+    },
+    {
+      "name": "直布罗陀",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_gi.png"
+    },
+    {
+      "name": "中非共和国",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_flag_cf.png"
+    }
+  ]
+}
