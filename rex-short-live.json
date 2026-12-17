@@ -1,0 +1,306 @@
+{
+  "name": "Rex·短视频与直播",
+  "description": "短视频、短剧与直播平台图标，共 75 个；整合自 Speedo、罐罐、ginibond；2026-12-17",
+  "icons": [
+    {
+      "name": "抖音·珠光·冰川青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yin_zhu_guang_bing_chuan_qing.png"
+    },
+    {
+      "name": "抖音·珠光·玫瑰红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yin_zhu_guang_mei_gui_hong.png"
+    },
+    {
+      "name": "抖音·珠光·经典黑红青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yin_zhu_guang_jing_dian_hei_hong_qing.png"
+    },
+    {
+      "name": "抖音·透明·冰川青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yin_tou_ming_bing_chuan_qing.png"
+    },
+    {
+      "name": "抖音·透明·玫瑰红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yin_tou_ming_mei_gui_hong.png"
+    },
+    {
+      "name": "抖音·透明·经典黑红青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yin_tou_ming_jing_dian_hei_hong_qing.png"
+    },
+    {
+      "name": "抖音·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yin_chun_bai.png"
+    },
+    {
+      "name": "抖音·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yin_style1.png"
+    },
+    {
+      "name": "抖音·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yin_style2.png"
+    },
+    {
+      "name": "抖音·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yin_style3.png"
+    },
+    {
+      "name": "抖音·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yin_style4.png"
+    },
+    {
+      "name": "斗鱼·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yu_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "斗鱼·珠光·经典橙金",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yu_zhu_guang_jing_dian_cheng_jin.png"
+    },
+    {
+      "name": "斗鱼·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yu_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "斗鱼·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yu_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "斗鱼·透明·经典橙金",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yu_tou_ming_jing_dian_cheng_jin.png"
+    },
+    {
+      "name": "斗鱼·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yu_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "斗鱼·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dou_yu_chun_bai.png"
+    },
+    {
+      "name": "红果短剧·珠光·桃花粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hong_guo_duan_ju_zhu_guang_tao_hua_fen.png"
+    },
+    {
+      "name": "红果短剧·珠光·经典橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hong_guo_duan_ju_zhu_guang_jing_dian_cheng.png"
+    },
+    {
+      "name": "红果短剧·珠光·翡翠青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hong_guo_duan_ju_zhu_guang_fei_cui_qing.png"
+    },
+    {
+      "name": "红果短剧·透明·桃花粉",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hong_guo_duan_ju_tou_ming_tao_hua_fen.png"
+    },
+    {
+      "name": "红果短剧·透明·经典橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hong_guo_duan_ju_tou_ming_jing_dian_cheng.png"
+    },
+    {
+      "name": "红果短剧·透明·翡翠青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hong_guo_duan_ju_tou_ming_fei_cui_qing.png"
+    },
+    {
+      "name": "红果短剧·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hong_guo_duan_ju_chun_bai.png"
+    },
+    {
+      "name": "红果短剧·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hong_guo_duan_ju_style1.png"
+    },
+    {
+      "name": "红果短剧·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hong_guo_duan_ju_style2.png"
+    },
+    {
+      "name": "红果短剧·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hong_guo_duan_ju_style3.png"
+    },
+    {
+      "name": "红果短剧·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hong_guo_duan_ju_style4.png"
+    },
+    {
+      "name": "黄果短剧·珠光·经典黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_huang_guo_duan_ju_zhu_guang_jing_dian_huang.png"
+    },
+    {
+      "name": "黄果短剧·透明·经典黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_huang_guo_duan_ju_tou_ming_jing_dian_huang.png"
+    },
+    {
+      "name": "黄果短剧·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_huang_guo_duan_ju_style1.png"
+    },
+    {
+      "name": "黄果短剧·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_huang_guo_duan_ju_style2.png"
+    },
+    {
+      "name": "黄果短剧·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_huang_guo_duan_ju_style3.png"
+    },
+    {
+      "name": "黄果短剧·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_huang_guo_duan_ju_style4.png"
+    },
+    {
+      "name": "黄果短剧·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_huang_guo_duan_ju_1.png"
+    },
+    {
+      "name": "黄果短剧·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_huang_guo_duan_ju_2.png"
+    },
+    {
+      "name": "虎牙·珠光·极光青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hu_ya_zhu_guang_ji_guang_qing.png"
+    },
+    {
+      "name": "虎牙·珠光·砂糖橘",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hu_ya_zhu_guang_sha_tang_ju.png"
+    },
+    {
+      "name": "虎牙·珠光·经典金",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hu_ya_zhu_guang_jing_dian_jin.png"
+    },
+    {
+      "name": "虎牙·透明·极光青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hu_ya_tou_ming_ji_guang_qing.png"
+    },
+    {
+      "name": "虎牙·透明·砂糖橘",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hu_ya_tou_ming_sha_tang_ju.png"
+    },
+    {
+      "name": "虎牙·透明·经典金",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hu_ya_tou_ming_jing_dian_jin.png"
+    },
+    {
+      "name": "虎牙·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hu_ya_chun_bai.png"
+    },
+    {
+      "name": "虎牙·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hu_ya_style1.png"
+    },
+    {
+      "name": "虎牙·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hu_ya_style2.png"
+    },
+    {
+      "name": "虎牙·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hu_ya_style3.png"
+    },
+    {
+      "name": "虎牙·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hu_ya_style4.png"
+    },
+    {
+      "name": "快手·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_kuai_shou_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "快手·珠光·经典橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_kuai_shou_zhu_guang_jing_dian_cheng.png"
+    },
+    {
+      "name": "快手·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_kuai_shou_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "快手·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_kuai_shou_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "快手·透明·经典橙",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_kuai_shou_tou_ming_jing_dian_cheng.png"
+    },
+    {
+      "name": "快手·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_kuai_shou_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "快手·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_kuai_shou_chun_bai.png"
+    },
+    {
+      "name": "快手·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_kuai_shou_style1.png"
+    },
+    {
+      "name": "快手·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_kuai_shou_style4.png"
+    },
+    {
+      "name": "西瓜视频·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_xi_gua_shi_pin_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "西瓜视频·珠光·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_xi_gua_shi_pin_zhu_guang_jing_dian_hong.png"
+    },
+    {
+      "name": "西瓜视频·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_xi_gua_shi_pin_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "西瓜视频·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_xi_gua_shi_pin_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "西瓜视频·透明·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_xi_gua_shi_pin_tou_ming_jing_dian_hong.png"
+    },
+    {
+      "name": "西瓜视频·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_xi_gua_shi_pin_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "西瓜视频·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_xi_gua_shi_pin_chun_bai.png"
+    },
+    {
+      "name": "直播·珠光·冰青蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_zhi_bo_zhu_guang_bing_qing_lan.png"
+    },
+    {
+      "name": "直播·珠光·经典玫红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_zhi_bo_zhu_guang_jing_dian_mei_hong.png"
+    },
+    {
+      "name": "直播·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_zhi_bo_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "直播·透明·冰青蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_zhi_bo_tou_ming_bing_qing_lan.png"
+    },
+    {
+      "name": "直播·透明·经典玫红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_zhi_bo_tou_ming_jing_dian_mei_hong.png"
+    },
+    {
+      "name": "直播·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_zhi_bo_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "直播·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_zhi_bo_chun_bai.png"
+    },
+    {
+      "name": "直播·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_zhi_bo_style1.png"
+    },
+    {
+      "name": "直播·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_zhi_bo_style2.png"
+    },
+    {
+      "name": "直播·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_zhi_bo_style3.png"
+    },
+    {
+      "name": "直播·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_zhi_bo_style4.png"
+    }
+  ]
+}

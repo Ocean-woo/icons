@@ -1,0 +1,110 @@
+{
+  "name": "Rex·片厂与发行",
+  "description": "电影片厂与发行公司图标，共 26 个；整合自 ginibond、huangxd；2026-12-17",
+  "icons": [
+    {
+      "name": "20th Century Fox",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_20th_century_fox.png"
+    },
+    {
+      "name": "A24·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_a24_1.png"
+    },
+    {
+      "name": "A24·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_a24_2.png"
+    },
+    {
+      "name": "A24·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_a24_3.webp"
+    },
+    {
+      "name": "A24·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_a24_4.gif"
+    },
+    {
+      "name": "A24·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_a24_5.png"
+    },
+    {
+      "name": "Columbia Pictures·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_columbia_pictures_1.png"
+    },
+    {
+      "name": "Columbia Pictures·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_columbia_pictures_2.png"
+    },
+    {
+      "name": "DC·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_dc_1.png"
+    },
+    {
+      "name": "DC·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_dc_2.png"
+    },
+    {
+      "name": "DC·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_dc_3.png"
+    },
+    {
+      "name": "DC·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_dc_4.png"
+    },
+    {
+      "name": "DC·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_dc_5.png"
+    },
+    {
+      "name": "东宝 Toho",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_dong_bao_toho.png"
+    },
+    {
+      "name": "DreamWorks Animation",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_dreamworks_animation.png"
+    },
+    {
+      "name": "吉卜力工作室·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_ji_bo_li_gong_zuo_shi_1.png"
+    },
+    {
+      "name": "吉卜力工作室·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_ji_bo_li_gong_zuo_shi_2.png"
+    },
+    {
+      "name": "漫威 Avengers",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_man_wei_avengers.png"
+    },
+    {
+      "name": "Marvel",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_marvel.png"
+    },
+    {
+      "name": "MGM",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_mgm.png"
+    },
+    {
+      "name": "Neon·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_neon_1.png"
+    },
+    {
+      "name": "Neon·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_neon_2.png"
+    },
+    {
+      "name": "United Artists·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_united_artists_1.png"
+    },
+    {
+      "name": "United Artists·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_united_artists_2.png"
+    },
+    {
+      "name": "Universal",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_universal.png"
+    },
+    {
+      "name": "Warner Bros",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_warner_bros.png"
+    }
+  ]
+}

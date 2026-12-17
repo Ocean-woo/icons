@@ -1,0 +1,1598 @@
+{
+  "name": "Rex·Emby 服务器（二）",
+  "description": "社区 Emby 服务器 logo，按名称排序第 2 部分，共 398 个；整合自 sooyaaabo、ginibond、huangxd；2026-12-17",
+  "icons": [
+    {
+      "name": "极盗·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ji_dao_1.png"
+    },
+    {
+      "name": "极盗·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ji_dao_2.png"
+    },
+    {
+      "name": "结束乐队·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_jie_shu_yue_dui_1.png"
+    },
+    {
+      "name": "结束乐队·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_jie_shu_yue_dui_2.png"
+    },
+    {
+      "name": "结束乐队·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_jie_shu_yue_dui_3.png"
+    },
+    {
+      "name": "惊蛰·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_jing_zhe_1.png"
+    },
+    {
+      "name": "惊蛰·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_jing_zhe_2.png"
+    },
+    {
+      "name": "惊蛰·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_jing_zhe_3.png"
+    },
+    {
+      "name": "惊蛰·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_jing_zhe_4.png"
+    },
+    {
+      "name": "惊蛰·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_jing_zhe_5.png"
+    },
+    {
+      "name": "惊蛰·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_jing_zhe_6.png"
+    },
+    {
+      "name": "惊蛰·7",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_jing_zhe_7.png"
+    },
+    {
+      "name": "卷毛鼠",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_juan_mao_shu.png"
+    },
+    {
+      "name": "July·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_july_1.png"
+    },
+    {
+      "name": "July·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_july_2.png"
+    },
+    {
+      "name": "July·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_july_3.png"
+    },
+    {
+      "name": "剧迷",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ju_mi.png"
+    },
+    {
+      "name": "聚影·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ju_ying_1.png"
+    },
+    {
+      "name": "聚影·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ju_ying_2.png"
+    },
+    {
+      "name": "卡戎 CharonTV·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ka_rong_charontv_1.png"
+    },
+    {
+      "name": "卡戎 CharonTV·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ka_rong_charontv_2.png"
+    },
+    {
+      "name": "卡戎 CharonTV·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ka_rong_charontv_3.png"
+    },
+    {
+      "name": "可乐·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ke_le_1.png"
+    },
+    {
+      "name": "可乐·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ke_le_2.jpg"
+    },
+    {
+      "name": "KFC·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kfc_1.png"
+    },
+    {
+      "name": "KFC·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kfc_2.png"
+    },
+    {
+      "name": "KFC V50·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kfc_v50_1.png"
+    },
+    {
+      "name": "KFC V50·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kfc_v50_2.png"
+    },
+    {
+      "name": "KFC V50·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kfc_v50_3.png"
+    },
+    {
+      "name": "Kiku·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kiku_1.png"
+    },
+    {
+      "name": "Kiku·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kiku_2.png"
+    },
+    {
+      "name": "Kiku·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kiku_3.png"
+    },
+    {
+      "name": "Kiku·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kiku_4.png"
+    },
+    {
+      "name": "Kiku·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kiku_5.png"
+    },
+    {
+      "name": "Kiku·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kiku_6.png"
+    },
+    {
+      "name": "KiTi·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kiti_1.png"
+    },
+    {
+      "name": "KiTi·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kiti_2.png"
+    },
+    {
+      "name": "KiTi·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kiti_3.png"
+    },
+    {
+      "name": "KL Emby·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kl_emby_1.png"
+    },
+    {
+      "name": "KL Emby·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kl_emby_2.png"
+    },
+    {
+      "name": "KL Emby·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kl_emby_3.png"
+    },
+    {
+      "name": "KL Emby·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kl_emby_4.png"
+    },
+    {
+      "name": "KL Emby·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kl_emby_5.png"
+    },
+    {
+      "name": "快乐大鸭·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kuai_le_da_ya_1.png"
+    },
+    {
+      "name": "快乐大鸭·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kuai_le_da_ya_2.png"
+    },
+    {
+      "name": "快乐大鸭·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kuai_le_da_ya_3.png"
+    },
+    {
+      "name": "快乐大鸭·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_kuai_le_da_ya_4.png"
+    },
+    {
+      "name": "徕卡",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lai_ka.png"
+    },
+    {
+      "name": "老鳖·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lao_bie_1.jpg"
+    },
+    {
+      "name": "老鳖·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lao_bie_2.jpg"
+    },
+    {
+      "name": "老大·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lao_da_1.png"
+    },
+    {
+      "name": "老大·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lao_da_2.png"
+    },
+    {
+      "name": "老友记·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lao_you_ji_1.png"
+    },
+    {
+      "name": "老友记·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lao_you_ji_2.png"
+    },
+    {
+      "name": "老友记·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lao_you_ji_3.jpg"
+    },
+    {
+      "name": "Le·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_le_1.png"
+    },
+    {
+      "name": "Le·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_le_2.png"
+    },
+    {
+      "name": "Le·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_le_3.png"
+    },
+    {
+      "name": "Le·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_le_4.png"
+    },
+    {
+      "name": "Le·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_le_5.png"
+    },
+    {
+      "name": "Le·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_le_6.jpg"
+    },
+    {
+      "name": "Le·7",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_le_7.png"
+    },
+    {
+      "name": "乐观",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_le_guan.png"
+    },
+    {
+      "name": "Levilde·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_levilde_1.png"
+    },
+    {
+      "name": "Levilde·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_levilde_2.png"
+    },
+    {
+      "name": "Levilde·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_levilde_3.png"
+    },
+    {
+      "name": "Levilde·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_levilde_4.png"
+    },
+    {
+      "name": "Levilde·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_levilde_5.png"
+    },
+    {
+      "name": "Levilde·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_levilde_6.png"
+    },
+    {
+      "name": "Levilde·7",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_levilde_7.jpg"
+    },
+    {
+      "name": "Levilde·8",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_levilde_8.jpg"
+    },
+    {
+      "name": "乐蛙·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_le_wa_1.png"
+    },
+    {
+      "name": "乐蛙·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_le_wa_2.png"
+    },
+    {
+      "name": "乐蛙·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_le_wa_3.png"
+    },
+    {
+      "name": "乐蛙·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_le_wa_4.png"
+    },
+    {
+      "name": "乐蛙·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_le_wa_5.jpg"
+    },
+    {
+      "name": "两个看未来·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_liang_ge_kan_wei_lai_1.png"
+    },
+    {
+      "name": "两个看未来·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_liang_ge_kan_wei_lai_2.png"
+    },
+    {
+      "name": "黎歌·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_li_ge_1.png"
+    },
+    {
+      "name": "黎歌·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_li_ge_2.png"
+    },
+    {
+      "name": "黎歌·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_li_ge_3.png"
+    },
+    {
+      "name": "狸花猫·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_li_hua_mao_1.png"
+    },
+    {
+      "name": "狸花猫·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_li_hua_mao_2.png"
+    },
+    {
+      "name": "Lily·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lily_1.png"
+    },
+    {
+      "name": "Lily·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lily_2.png"
+    },
+    {
+      "name": "Lily·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lily_3.png"
+    },
+    {
+      "name": "Lily·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lily_4.png"
+    },
+    {
+      "name": "Lily·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lily_5.png"
+    },
+    {
+      "name": "灵车 顺影·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ling_che_shun_ying_1.png"
+    },
+    {
+      "name": "灵车 顺影·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ling_che_shun_ying_2.png"
+    },
+    {
+      "name": "灵车 顺影·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ling_che_shun_ying_3.jpg"
+    },
+    {
+      "name": "灵车 顺影·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ling_che_shun_ying_4.jpg"
+    },
+    {
+      "name": "铃花雨",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ling_hua_yu.png"
+    },
+    {
+      "name": "临境 Liminal·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_liminal_1.png"
+    },
+    {
+      "name": "临境 Liminal·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_liminal_2.png"
+    },
+    {
+      "name": "临境 Liminal·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_liminal_3.png"
+    },
+    {
+      "name": "临境 Liminal·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_liminal_4.png"
+    },
+    {
+      "name": "临境 Liminal·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_liminal_5.png"
+    },
+    {
+      "name": "临境 Liminal·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_liminal_6.png"
+    },
+    {
+      "name": "临境 Liminal·7",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_liminal_7.png"
+    },
+    {
+      "name": "临境 Liminal·8",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_liminal_8.png"
+    },
+    {
+      "name": "临境 Liminal·9",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_liminal_9.png"
+    },
+    {
+      "name": "临境 Liminal·10",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_liminal_10.jpg"
+    },
+    {
+      "name": "临境 Liminal·302",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_liminal_302.jpg"
+    },
+    {
+      "name": "临境 Liminal·2.0",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_liminal_2_0.jpg"
+    },
+    {
+      "name": "临境 Lite·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_lite_1.png"
+    },
+    {
+      "name": "临境 Lite·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_lite_2.png"
+    },
+    {
+      "name": "临境 Pro·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_pro_1.png"
+    },
+    {
+      "name": "临境 Pro·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lin_jing_pro_2.png"
+    },
+    {
+      "name": "流光画廊·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_liu_guang_hua_lang_1.png"
+    },
+    {
+      "name": "流光画廊·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_liu_guang_hua_lang_2.png"
+    },
+    {
+      "name": "流光画廊·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_liu_guang_hua_lang_3.png"
+    },
+    {
+      "name": "琉璃",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_liu_li.png"
+    },
+    {
+      "name": "琉璃门",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_liu_li_men.png"
+    },
+    {
+      "name": "流星",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_liu_xing.png"
+    },
+    {
+      "name": "流影社·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_liu_ying_she_1.png"
+    },
+    {
+      "name": "流影社·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_liu_ying_she_2.png"
+    },
+    {
+      "name": "流影社·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_liu_ying_she_3.png"
+    },
+    {
+      "name": "流影社·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_liu_ying_she_4.png"
+    },
+    {
+      "name": "理想国·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_li_xiang_guo_1.png"
+    },
+    {
+      "name": "理想国·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_li_xiang_guo_2.png"
+    },
+    {
+      "name": "Long·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_long_1.png"
+    },
+    {
+      "name": "Long·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_long_2.png"
+    },
+    {
+      "name": "Long·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_long_3.png"
+    },
+    {
+      "name": "龙猫 ToToRo·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_long_mao_totoro_1.png"
+    },
+    {
+      "name": "龙猫 ToToRo·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_long_mao_totoro_2.png"
+    },
+    {
+      "name": "LongPorn",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_longporn.png"
+    },
+    {
+      "name": "Loser 1111·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_loser_1111_1.png"
+    },
+    {
+      "name": "Loser 1111·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_loser_1111_2.png"
+    },
+    {
+      "name": "Loser 1111·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_loser_1111_3.png"
+    },
+    {
+      "name": "Loser 1111·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_loser_1111_4.png"
+    },
+    {
+      "name": "Loser 1111·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_loser_1111_5.png"
+    },
+    {
+      "name": "Lunaris Vault·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lunaris_vault_1.png"
+    },
+    {
+      "name": "Lunaris Vault·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lunaris_vault_2.png"
+    },
+    {
+      "name": "Lunaris Vault·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lunaris_vault_3.png"
+    },
+    {
+      "name": "Lunaris Vault·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lunaris_vault_4.png"
+    },
+    {
+      "name": "Lunaris Vault·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lunaris_vault_5.png"
+    },
+    {
+      "name": "Lunaris Vault·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lunaris_vault_6.png"
+    },
+    {
+      "name": "Lunaris Vault·7",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lunaris_vault_7.png"
+    },
+    {
+      "name": "Lunaris Vault·8",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lunaris_vault_8.png"
+    },
+    {
+      "name": "Lunaris Vault·9",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lunaris_vault_9.png"
+    },
+    {
+      "name": "Lunaris Vault·10",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lunaris_vault_10.jpg"
+    },
+    {
+      "name": "Lunaris Vault·11",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lunaris_vault_11.png"
+    },
+    {
+      "name": "Lunaris Vault·12",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lunaris_vault_12.png"
+    },
+    {
+      "name": "萝卜",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_luo_bo.png"
+    },
+    {
+      "name": "LustfulBoy·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lustfulboy_1.png"
+    },
+    {
+      "name": "LustfulBoy·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lustfulboy_2.png"
+    },
+    {
+      "name": "LustfulBoy·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lustfulboy_3.png"
+    },
+    {
+      "name": "Luxrealm·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_luxrealm_1.png"
+    },
+    {
+      "name": "Luxrealm·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_luxrealm_2.png"
+    },
+    {
+      "name": "Luxrealm·Pro",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_luxrealm_pro.jpg"
+    },
+    {
+      "name": "鹿苑·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lu_yuan_1.png"
+    },
+    {
+      "name": "鹿苑·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lu_yuan_2.png"
+    },
+    {
+      "name": "略略略·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lve_lve_lve_1.png"
+    },
+    {
+      "name": "略略略·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lve_lve_lve_2.png"
+    },
+    {
+      "name": "LXS",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lxs.png"
+    },
+    {
+      "name": "Lyrebird 琴鸟·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lyrebird_qin_niao_1.png"
+    },
+    {
+      "name": "Lyrebird 琴鸟·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lyrebird_qin_niao_2.png"
+    },
+    {
+      "name": "Lyrebird 琴鸟·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lyrebird_qin_niao_3.png"
+    },
+    {
+      "name": "Lyrebird 琴鸟·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lyrebird_qin_niao_4.png"
+    },
+    {
+      "name": "Lyrebird 琴鸟·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lyrebird_qin_niao_5.png"
+    },
+    {
+      "name": "Lyrebird 琴鸟·青鸟",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_lyrebird_qin_niao_qing_niao.png"
+    },
+    {
+      "name": "M Entertainment",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_m_entertainment.png"
+    },
+    {
+      "name": "麦当劳·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mai_dang_lao_1.png"
+    },
+    {
+      "name": "麦当劳·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mai_dang_lao_2.png"
+    },
+    {
+      "name": "麦当劳·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mai_dang_lao_3.png"
+    },
+    {
+      "name": "麦当劳·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mai_dang_lao_4.png"
+    },
+    {
+      "name": "麦当劳·公益",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mai_dang_lao_gong_yi.png"
+    },
+    {
+      "name": "麦当劳·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mai_dang_lao_5.jpg"
+    },
+    {
+      "name": "麦当劳·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mai_dang_lao_6.png"
+    },
+    {
+      "name": "麦当劳·7",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mai_dang_lao_7.png"
+    },
+    {
+      "name": "猫和老鼠·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_he_lao_shu_1.png"
+    },
+    {
+      "name": "猫和老鼠·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_he_lao_shu_2.png"
+    },
+    {
+      "name": "猫猫·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_mao_1.png"
+    },
+    {
+      "name": "猫猫·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_mao_2.png"
+    },
+    {
+      "name": "猫猫·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_mao_3.jpg"
+    },
+    {
+      "name": "猫窝影视·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_wo_ying_shi_1.png"
+    },
+    {
+      "name": "猫窝影视·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_wo_ying_shi_2.png"
+    },
+    {
+      "name": "猫窝影视·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_wo_ying_shi_3.png"
+    },
+    {
+      "name": "猫窝影视·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_wo_ying_shi_4.png"
+    },
+    {
+      "name": "猫窝影视·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_wo_ying_shi_5.png"
+    },
+    {
+      "name": "猫熊 EmbyClub·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_xiong_embyclub_1.png"
+    },
+    {
+      "name": "猫熊 EmbyClub·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_xiong_embyclub_2.png"
+    },
+    {
+      "name": "猫熊 EmbyClub·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_xiong_embyclub_3.png"
+    },
+    {
+      "name": "猫熊 EmbyClub·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_xiong_embyclub_4.png"
+    },
+    {
+      "name": "猫眼·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_yan_1.png"
+    },
+    {
+      "name": "猫眼·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_yan_2.png"
+    },
+    {
+      "name": "猫眼·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_yan_3.png"
+    },
+    {
+      "name": "猫眼·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_yan_4.png"
+    },
+    {
+      "name": "猫爪·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_zhao_1.png"
+    },
+    {
+      "name": "猫爪·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mao_zhao_2.png"
+    },
+    {
+      "name": "ME·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_me_1.png"
+    },
+    {
+      "name": "ME·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_me_2.png"
+    },
+    {
+      "name": "ME·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_me_3.png"
+    },
+    {
+      "name": "ME·2.0",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_me_2_0.jpg"
+    },
+    {
+      "name": "ME·2.0·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_me_2_0_2.png"
+    },
+    {
+      "name": "ME·2.0·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_me_2_0_3.png"
+    },
+    {
+      "name": "ME·1.0",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_me_1_0.jpg"
+    },
+    {
+      "name": "ME·2.0·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_me_2_0_4.jpg"
+    },
+    {
+      "name": "ME·2.0·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_me_2_0_5.jpg"
+    },
+    {
+      "name": "ME BAVA·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_me_bava_1.png"
+    },
+    {
+      "name": "ME BAVA·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_me_bava_2.png"
+    },
+    {
+      "name": "ME BAVA·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_me_bava_3.png"
+    },
+    {
+      "name": "ME BAVA·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_me_bava_4.png"
+    },
+    {
+      "name": "MeatHub·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_meathub_1.png"
+    },
+    {
+      "name": "MeatHub·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_meathub_2.png"
+    },
+    {
+      "name": "Mefun·普通",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mefun_pu_tong.png"
+    },
+    {
+      "name": "Mefun·普通·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mefun_pu_tong_2.png"
+    },
+    {
+      "name": "Mefun·Porn",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mefun_porn.png"
+    },
+    {
+      "name": "Mefun·Porn·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mefun_porn_2.png"
+    },
+    {
+      "name": "Mefun·VIP",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mefun_vip.png"
+    },
+    {
+      "name": "门宝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_men_bao.png"
+    },
+    {
+      "name": "梦蝶·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_meng_die_1.png"
+    },
+    {
+      "name": "梦蝶·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_meng_die_2.jpg"
+    },
+    {
+      "name": "梦工厂·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_meng_gong_chang_1.png"
+    },
+    {
+      "name": "梦工厂·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_meng_gong_chang_2.png"
+    },
+    {
+      "name": "梦工厂·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_meng_gong_chang_3.png"
+    },
+    {
+      "name": "梦工厂·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_meng_gong_chang_4.png"
+    },
+    {
+      "name": "梦工厂·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_meng_gong_chang_5.png"
+    },
+    {
+      "name": "MICU·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_micu_1.png"
+    },
+    {
+      "name": "MICU·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_micu_2.png"
+    },
+    {
+      "name": "MICU·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_micu_3.png"
+    },
+    {
+      "name": "Miorina",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_miorina.png"
+    },
+    {
+      "name": "Mirai·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mirai_1.png"
+    },
+    {
+      "name": "Mirai·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mirai_2.png"
+    },
+    {
+      "name": "Mirai·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mirai_3.png"
+    },
+    {
+      "name": "MisakaF",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_misakaf.png"
+    },
+    {
+      "name": "Misaya·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_misaya_1.png"
+    },
+    {
+      "name": "Misaya·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_misaya_2.png"
+    },
+    {
+      "name": "Misaya·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_misaya_3.png"
+    },
+    {
+      "name": "Misaya·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_misaya_4.png"
+    },
+    {
+      "name": "Misaya·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_misaya_5.png"
+    },
+    {
+      "name": "Misaya·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_misaya_6.jpg"
+    },
+    {
+      "name": "Misty·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_misty_1.png"
+    },
+    {
+      "name": "Misty·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_misty_2.png"
+    },
+    {
+      "name": "Misty+",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mistyplus.png"
+    },
+    {
+      "name": "蜜糖",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mi_tang.jpg"
+    },
+    {
+      "name": "蜜雪冰城·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mi_xue_bing_cheng_1.png"
+    },
+    {
+      "name": "蜜雪冰城·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mi_xue_bing_cheng_2.png"
+    },
+    {
+      "name": "蘑菇·公费",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_gu_gong_fei.png"
+    },
+    {
+      "name": "蘑菇·见手青",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_gu_jian_shou_qing.png"
+    },
+    {
+      "name": "蘑菇·影盘",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_gu_ying_pan.png"
+    },
+    {
+      "name": "蘑菇·Pro",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_gu_pro.png"
+    },
+    {
+      "name": "蘑菇·Ultra",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_gu_ultra.png"
+    },
+    {
+      "name": "茉莉·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_li_1.png"
+    },
+    {
+      "name": "茉莉·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_li_2.png"
+    },
+    {
+      "name": "茉莉·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_li_3.jpg"
+    },
+    {
+      "name": "莫梅·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_mei_1.png"
+    },
+    {
+      "name": "莫梅·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_mei_2.png"
+    },
+    {
+      "name": "莫梅·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_mei_3.png"
+    },
+    {
+      "name": "Monta HD·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_monta_hd_1.png"
+    },
+    {
+      "name": "Monta HD·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_monta_hd_2.png"
+    },
+    {
+      "name": "Monta HD·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_monta_hd_3.png"
+    },
+    {
+      "name": "Monta HD·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_monta_hd_4.png"
+    },
+    {
+      "name": "墨鱼 Cuttlefish",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_yu_cuttlefish.png"
+    },
+    {
+      "name": "墨云阁·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_yun_ge_1.png"
+    },
+    {
+      "name": "墨云阁·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_yun_ge_2.png"
+    },
+    {
+      "name": "墨云阁·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_yun_ge_3.png"
+    },
+    {
+      "name": "墨云阁·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_yun_ge_4.png"
+    },
+    {
+      "name": "墨云阁·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_yun_ge_5.png"
+    },
+    {
+      "name": "墨云阁·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_mo_yun_ge_6.png"
+    },
+    {
+      "name": "Msky·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_msky_1.png"
+    },
+    {
+      "name": "Msky·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_msky_2.png"
+    },
+    {
+      "name": "Msky·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_msky_3.png"
+    },
+    {
+      "name": "Msky·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_msky_4.png"
+    },
+    {
+      "name": "Msky·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_msky_5.png"
+    },
+    {
+      "name": "Msky·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_msky_6.png"
+    },
+    {
+      "name": "Naiko",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_naiko.png"
+    },
+    {
+      "name": "Nayovo·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nayovo_1.png"
+    },
+    {
+      "name": "Nayovo·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nayovo_2.png"
+    },
+    {
+      "name": "Nayovo·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nayovo_3.png"
+    },
+    {
+      "name": "Nayovo·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nayovo_4.png"
+    },
+    {
+      "name": "Nayovo·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nayovo_5.png"
+    },
+    {
+      "name": "哪吒",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ne_zha.png"
+    },
+    {
+      "name": "哪吒云 KFC",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ne_zha_yun_kfc.png"
+    },
+    {
+      "name": "Nice Duck 好鸭",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nice_duck_hao_ya.png"
+    },
+    {
+      "name": "Nice Emby·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nice_emby_1.png"
+    },
+    {
+      "name": "Nice Emby·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nice_emby_2.jpg"
+    },
+    {
+      "name": "你好 Hello·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ni_hao_hello_1.png"
+    },
+    {
+      "name": "你好 Hello·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ni_hao_hello_2.png"
+    },
+    {
+      "name": "你好 Hello·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ni_hao_hello_3.png"
+    },
+    {
+      "name": "你好 Hello·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ni_hao_hello_4.png"
+    },
+    {
+      "name": "你好 Hello·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ni_hao_hello_5.png"
+    },
+    {
+      "name": "你好 Hello·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ni_hao_hello_6.png"
+    },
+    {
+      "name": "你好 Hello·7",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ni_hao_hello_7.png"
+    },
+    {
+      "name": "你好 Hello·新",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ni_hao_hello_xin.png"
+    },
+    {
+      "name": "你好 Hello·HK",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ni_hao_hello_hk.png"
+    },
+    {
+      "name": "你好 Hello·8",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ni_hao_hello_8.jpg"
+    },
+    {
+      "name": "你好 Hello·9",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ni_hao_hello_9.jpg"
+    },
+    {
+      "name": "你好 Hello·2.0 新",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ni_hao_hello_2_0_xin.png"
+    },
+    {
+      "name": "你好 Hello·2.0 优化新",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ni_hao_hello_2_0_you_hua_xin.png"
+    },
+    {
+      "name": "牛逼·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_niu_bi_1.png"
+    },
+    {
+      "name": "牛逼·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_niu_bi_2.png"
+    },
+    {
+      "name": "牛逼·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_niu_bi_3.png"
+    },
+    {
+      "name": "牛逼·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_niu_bi_4.png"
+    },
+    {
+      "name": "牛逼·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_niu_bi_5.jpg"
+    },
+    {
+      "name": "牛逼·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_niu_bi_6.png"
+    },
+    {
+      "name": "NON",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_non.png"
+    },
+    {
+      "name": "NON mini",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_non_mini.png"
+    },
+    {
+      "name": "NovaHelix Streamix",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_novahelix_streamix.png"
+    },
+    {
+      "name": "NOX·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nox_1.png"
+    },
+    {
+      "name": "NOX·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nox_2.png"
+    },
+    {
+      "name": "NOX·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nox_3.png"
+    },
+    {
+      "name": "NOX·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nox_4.png"
+    },
+    {
+      "name": "NSFW·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nsfw_1.png"
+    },
+    {
+      "name": "NSFW·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nsfw_2.png"
+    },
+    {
+      "name": "NSFW·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nsfw_3.png"
+    },
+    {
+      "name": "NSFW·秋名山决战",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nsfw_qiu_ming_shan_jue_zhan.png"
+    },
+    {
+      "name": "NSFW·秋名山决战·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nsfw_qiu_ming_shan_jue_zhan_2.png"
+    },
+    {
+      "name": "NTR·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ntr_1.png"
+    },
+    {
+      "name": "NTR·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ntr_2.png"
+    },
+    {
+      "name": "NubeBelle",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nubebelle.png"
+    },
+    {
+      "name": "NyaMedia·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nyamedia_1.png"
+    },
+    {
+      "name": "NyaMedia·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nyamedia_2.png"
+    },
+    {
+      "name": "NyaMedia·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_nyamedia_3.png"
+    },
+    {
+      "name": "Odyssey+·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_odysseyplus_1.png"
+    },
+    {
+      "name": "Odyssey+·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_odysseyplus_2.png"
+    },
+    {
+      "name": "OK Emby·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ok_emby_1.png"
+    },
+    {
+      "name": "OK Emby·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ok_emby_2.png"
+    },
+    {
+      "name": "OK Emby·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ok_emby_3.png"
+    },
+    {
+      "name": "OK Emby·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ok_emby_4.png"
+    },
+    {
+      "name": "OneEmby",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_oneemby.jpg"
+    },
+    {
+      "name": "Onyra",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_onyra.png"
+    },
+    {
+      "name": "Onyra·暗色",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_onyra_an_se.png"
+    },
+    {
+      "name": "Onyra·亮色",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_onyra_liang_se.png"
+    },
+    {
+      "name": "Onyra·VIP",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_onyra_vip.png"
+    },
+    {
+      "name": "Onyra·VIP·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_onyra_vip_2.png"
+    },
+    {
+      "name": "Ouo",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ouo.png"
+    },
+    {
+      "name": "Own",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_own.png"
+    },
+    {
+      "name": "跑路·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pao_lu_1.png"
+    },
+    {
+      "name": "跑路·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pao_lu_2.png"
+    },
+    {
+      "name": "跑路·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pao_lu_3.png"
+    },
+    {
+      "name": "泡面",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pao_mian.png"
+    },
+    {
+      "name": "Paul·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_paul_1.png"
+    },
+    {
+      "name": "Paul·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_paul_2.png"
+    },
+    {
+      "name": "Paul·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_paul_3.png"
+    },
+    {
+      "name": "PDX Lab",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pdx_lab.png"
+    },
+    {
+      "name": "PeekPeek",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_peekpeek.png"
+    },
+    {
+      "name": "Phoenix",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_phoenix.png"
+    },
+    {
+      "name": "PiliPili·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pilipili_1.png"
+    },
+    {
+      "name": "PiliPili·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pilipili_2.png"
+    },
+    {
+      "name": "PiliPili·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pilipili_3.png"
+    },
+    {
+      "name": "PiliPili·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pilipili_4.png"
+    },
+    {
+      "name": "PiliPili·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pilipili_5.png"
+    },
+    {
+      "name": "PiliPili·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pilipili_6.png"
+    },
+    {
+      "name": "PiliPili·7",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pilipili_7.png"
+    },
+    {
+      "name": "PiliPili·8",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pilipili_8.png"
+    },
+    {
+      "name": "PiliPili·9",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pilipili_9.png"
+    },
+    {
+      "name": "PingMe",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pingme.png"
+    },
+    {
+      "name": "拼好服·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pin_hao_fu_1.png"
+    },
+    {
+      "name": "拼好服·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pin_hao_fu_2.png"
+    },
+    {
+      "name": "拼好服·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pin_hao_fu_3.png"
+    },
+    {
+      "name": "PlayZ·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_playz_1.png"
+    },
+    {
+      "name": "PlayZ·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_playz_2.png"
+    },
+    {
+      "name": "Plumber·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_plumber_1.png"
+    },
+    {
+      "name": "Plumber·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_plumber_2.png"
+    },
+    {
+      "name": "Plumber·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_plumber_3.png"
+    },
+    {
+      "name": "Plumber·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_plumber_4.png"
+    },
+    {
+      "name": "Plumber·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_plumber_5.png"
+    },
+    {
+      "name": "Plumber·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_plumber_6.png"
+    },
+    {
+      "name": "Polo",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_polo.png"
+    },
+    {
+      "name": "PornDX·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_porndx_1.png"
+    },
+    {
+      "name": "PornDX·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_porndx_2.png"
+    },
+    {
+      "name": "PornEmby·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pornemby_1.png"
+    },
+    {
+      "name": "PornEmby·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pornemby_2.png"
+    },
+    {
+      "name": "PornEmby·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pornemby_3.png"
+    },
+    {
+      "name": "PornJerry·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pornjerry_1.png"
+    },
+    {
+      "name": "PornJerry·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pornjerry_2.png"
+    },
+    {
+      "name": "PornJerry·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pornjerry_3.png"
+    },
+    {
+      "name": "PornJerry·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pornjerry_4.png"
+    },
+    {
+      "name": "PornJerry·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_pornjerry_5.jpg"
+    },
+    {
+      "name": "PrejuDice",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_prejudice.png"
+    },
+    {
+      "name": "起点站·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qi_dian_zhan_1.png"
+    },
+    {
+      "name": "起点站·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qi_dian_zhan_2.png"
+    },
+    {
+      "name": "起点站·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qi_dian_zhan_3.png"
+    },
+    {
+      "name": "青梅映画·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_mei_ying_hua_1.png"
+    },
+    {
+      "name": "青梅映画·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_mei_ying_hua_2.png"
+    },
+    {
+      "name": "青梅映画·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_mei_ying_hua_3.png"
+    },
+    {
+      "name": "青梅映画·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_mei_ying_hua_4.png"
+    },
+    {
+      "name": "青梅映画·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_mei_ying_hua_5.png"
+    },
+    {
+      "name": "青梅映画·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_mei_ying_hua_6.png"
+    },
+    {
+      "name": "青柠映画·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_ning_ying_hua_1.png"
+    },
+    {
+      "name": "青柠映画·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_ning_ying_hua_2.png"
+    },
+    {
+      "name": "青柠映画·3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_ning_ying_hua_3.png"
+    },
+    {
+      "name": "青柠映画·4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_ning_ying_hua_4.png"
+    },
+    {
+      "name": "青柠映画·5",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_ning_ying_hua_5.png"
+    },
+    {
+      "name": "青柠映画·6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_ning_ying_hua_6.png"
+    },
+    {
+      "name": "清水映画·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_shui_ying_hua_1.png"
+    },
+    {
+      "name": "清水映画·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qing_shui_ying_hua_2.png"
+    },
+    {
+      "name": "起源影视·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qi_yuan_ying_shi_1.png"
+    },
+    {
+      "name": "起源影视·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qi_yuan_ying_shi_2.png"
+    },
+    {
+      "name": "QMS",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qms.png"
+    },
+    {
+      "name": "取经阁",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qu_jing_ge.png"
+    },
+    {
+      "name": "Raise·1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_raise_1.png"
+    },
+    {
+      "name": "Raise·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_raise_2.png"
+    },
+    {
+      "name": "Ridley Scott",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_ridley_scott.png"
+    },
+    {
+      "name": "Robo·机器人",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_robo_ji_qi_ren.png"
+    },
+    {
+      "name": "Robo·机器人·2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_robo_ji_qi_ren_2.png"
+    }
+  ]
+}

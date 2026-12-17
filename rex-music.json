@@ -1,0 +1,562 @@
+{
+  "name": "Rex·音乐与音源",
+  "description": "音乐平台与音源图标，共 139 个；整合自 Speedo、罐罐；2026-12-17",
+  "icons": [
+    {
+      "name": "Apple Music·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "Apple Music·珠光·经典玫红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_zhu_guang_jing_dian_mei_hong.png"
+    },
+    {
+      "name": "Apple Music·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "Apple Music·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "Apple Music·透明·经典玫红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_tou_ming_jing_dian_mei_hong.png"
+    },
+    {
+      "name": "Apple Music·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "Apple Music·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_chun_bai.png"
+    },
+    {
+      "name": "Apple Music 古典乐·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_gu_dian_le_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "Apple Music 古典乐·珠光·经典暖金",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_gu_dian_le_zhu_guang_jing_dian_nuan_jin.png"
+    },
+    {
+      "name": "Apple Music 古典乐·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_gu_dian_le_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "Apple Music 古典乐·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_gu_dian_le_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "Apple Music 古典乐·透明·经典暖金",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_gu_dian_le_tou_ming_jing_dian_nuan_jin.png"
+    },
+    {
+      "name": "Apple Music 古典乐·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_gu_dian_le_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "Apple Music 古典乐·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_apple_music_gu_dian_le_chun_bai.png"
+    },
+    {
+      "name": "波点音乐·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_bo_dian_yin_yue_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "波点音乐·珠光·经典黑白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_bo_dian_yin_yue_zhu_guang_jing_dian_hei_bai.png"
+    },
+    {
+      "name": "波点音乐·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_bo_dian_yin_yue_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "波点音乐·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_bo_dian_yin_yue_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "波点音乐·透明·经典黑白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_bo_dian_yin_yue_tou_ming_jing_dian_hei_bai.png"
+    },
+    {
+      "name": "波点音乐·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_bo_dian_yin_yue_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "波点音乐·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_bo_dian_yin_yue_chun_bai.png"
+    },
+    {
+      "name": "番茄音乐·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_fan_qie_yin_yue_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "番茄音乐·珠光·经典橙红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_fan_qie_yin_yue_zhu_guang_jing_dian_cheng_hong.png"
+    },
+    {
+      "name": "番茄音乐·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_fan_qie_yin_yue_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "番茄音乐·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_fan_qie_yin_yue_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "番茄音乐·透明·经典橙红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_fan_qie_yin_yue_tou_ming_jing_dian_cheng_hong.png"
+    },
+    {
+      "name": "番茄音乐·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_fan_qie_yin_yue_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "番茄音乐·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_fan_qie_yin_yue_chun_bai.png"
+    },
+    {
+      "name": "酷狗概念版·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_gai_nian_ban_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "酷狗概念版·珠光·经典蓝绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_gai_nian_ban_zhu_guang_jing_dian_lan_lv.png"
+    },
+    {
+      "name": "酷狗概念版·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_gai_nian_ban_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "酷狗概念版·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_gai_nian_ban_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "酷狗概念版·透明·经典蓝绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_gai_nian_ban_tou_ming_jing_dian_lan_lv.png"
+    },
+    {
+      "name": "酷狗概念版·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_gai_nian_ban_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "酷狗概念版·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_gai_nian_ban_chun_bai.png"
+    },
+    {
+      "name": "酷狗音乐·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_yin_yue_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "酷狗音乐·珠光·经典蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_yin_yue_zhu_guang_jing_dian_lan.png"
+    },
+    {
+      "name": "酷狗音乐·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_yin_yue_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "酷狗音乐·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_yin_yue_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "酷狗音乐·透明·经典蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_yin_yue_tou_ming_jing_dian_lan.png"
+    },
+    {
+      "name": "酷狗音乐·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_yin_yue_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "酷狗音乐·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_yin_yue_chun_bai.png"
+    },
+    {
+      "name": "酷狗音乐·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_yin_yue_style1.png"
+    },
+    {
+      "name": "酷狗音乐·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_yin_yue_style2.png"
+    },
+    {
+      "name": "酷狗音乐·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_yin_yue_style3.png"
+    },
+    {
+      "name": "酷狗音乐·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_gou_yin_yue_style4.png"
+    },
+    {
+      "name": "酷我音乐·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_wo_yin_yue_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "酷我音乐·珠光·经典橙黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_wo_yin_yue_zhu_guang_jing_dian_cheng_huang.png"
+    },
+    {
+      "name": "酷我音乐·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_wo_yin_yue_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "酷我音乐·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_wo_yin_yue_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "酷我音乐·透明·经典橙黄",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_wo_yin_yue_tou_ming_jing_dian_cheng_huang.png"
+    },
+    {
+      "name": "酷我音乐·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_wo_yin_yue_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "酷我音乐·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_wo_yin_yue_chun_bai.png"
+    },
+    {
+      "name": "酷我音乐·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_wo_yin_yue_style1.png"
+    },
+    {
+      "name": "酷我音乐·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_wo_yin_yue_style2.png"
+    },
+    {
+      "name": "酷我音乐·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ku_wo_yin_yue_style4.png"
+    },
+    {
+      "name": "落雪音源·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_luo_xue_yin_yuan_style1.png"
+    },
+    {
+      "name": "落雪音源·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_luo_xue_yin_yuan_style2.png"
+    },
+    {
+      "name": "落雪音源·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_luo_xue_yin_yuan_style3.png"
+    },
+    {
+      "name": "落雪音源·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_luo_xue_yin_yuan_style4.png"
+    },
+    {
+      "name": "猫源·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mao_yuan_style1.png"
+    },
+    {
+      "name": "猫源·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mao_yuan_style2.png"
+    },
+    {
+      "name": "猫源·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mao_yuan_style3.png"
+    },
+    {
+      "name": "猫源·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mao_yuan_style4.png"
+    },
+    {
+      "name": "咪咕音乐·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mi_gu_yin_yue_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "咪咕音乐·珠光·经典玫红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mi_gu_yin_yue_zhu_guang_jing_dian_mei_hong.png"
+    },
+    {
+      "name": "咪咕音乐·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mi_gu_yin_yue_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "咪咕音乐·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mi_gu_yin_yue_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "咪咕音乐·透明·经典玫红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mi_gu_yin_yue_tou_ming_jing_dian_mei_hong.png"
+    },
+    {
+      "name": "咪咕音乐·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mi_gu_yin_yue_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "咪咕音乐·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mi_gu_yin_yue_chun_bai.png"
+    },
+    {
+      "name": "咪咕音乐·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mi_gu_yin_yue_style3.png"
+    },
+    {
+      "name": "咪咕音乐·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mi_gu_yin_yue_style1.png"
+    },
+    {
+      "name": "咪咕音乐·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mi_gu_yin_yue_style2.png"
+    },
+    {
+      "name": "千千音乐·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qian_qian_yin_yue_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "千千音乐·珠光·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qian_qian_yin_yue_zhu_guang_jing_dian_hong.png"
+    },
+    {
+      "name": "千千音乐·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qian_qian_yin_yue_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "千千音乐·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qian_qian_yin_yue_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "千千音乐·透明·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qian_qian_yin_yue_tou_ming_jing_dian_hong.png"
+    },
+    {
+      "name": "千千音乐·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qian_qian_yin_yue_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "千千音乐·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qian_qian_yin_yue_chun_bai.png"
+    },
+    {
+      "name": "汽水音乐·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qi_shui_yin_yue_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "汽水音乐·珠光·经典青柠",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qi_shui_yin_yue_zhu_guang_jing_dian_qing_ning.png"
+    },
+    {
+      "name": "汽水音乐·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qi_shui_yin_yue_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "汽水音乐·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qi_shui_yin_yue_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "汽水音乐·透明·经典青柠",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qi_shui_yin_yue_tou_ming_jing_dian_qing_ning.png"
+    },
+    {
+      "name": "汽水音乐·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qi_shui_yin_yue_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "汽水音乐·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qi_shui_yin_yue_chun_bai.png"
+    },
+    {
+      "name": "QQ音乐·珠光·冰湖蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qq_yin_yue_zhu_guang_bing_hu_lan.png"
+    },
+    {
+      "name": "QQ音乐·珠光·经典黄绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qq_yin_yue_zhu_guang_jing_dian_huang_lv.png"
+    },
+    {
+      "name": "QQ音乐·珠光·香芋紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qq_yin_yue_zhu_guang_xiang_yu_zi.png"
+    },
+    {
+      "name": "QQ音乐·透明·冰湖蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qq_yin_yue_tou_ming_bing_hu_lan.png"
+    },
+    {
+      "name": "QQ音乐·透明·经典黄绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qq_yin_yue_tou_ming_jing_dian_huang_lv.png"
+    },
+    {
+      "name": "QQ音乐·透明·香芋紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qq_yin_yue_tou_ming_xiang_yu_zi.png"
+    },
+    {
+      "name": "QQ音乐·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qq_yin_yue_chun_bai.png"
+    },
+    {
+      "name": "QQ音乐·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qq_yin_yue_style1.png"
+    },
+    {
+      "name": "QQ音乐·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qq_yin_yue_style2.png"
+    },
+    {
+      "name": "QQ音乐·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qq_yin_yue_style3.png"
+    },
+    {
+      "name": "QQ音乐·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qq_yin_yue_style4.png"
+    },
+    {
+      "name": "全豆要音源·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_quan_dou_yao_yin_yuan_style1.png"
+    },
+    {
+      "name": "全豆要音源·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_quan_dou_yao_yin_yuan_style2.png"
+    },
+    {
+      "name": "全豆要音源·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_quan_dou_yao_yin_yuan_style3.png"
+    },
+    {
+      "name": "全豆要音源·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_quan_dou_yao_yin_yuan_style4.png"
+    },
+    {
+      "name": "Spotify·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_spotify_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "Spotify·珠光·经典绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_spotify_zhu_guang_jing_dian_lv.png"
+    },
+    {
+      "name": "Spotify·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_spotify_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "Spotify·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_spotify_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "Spotify·透明·经典绿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_spotify_tou_ming_jing_dian_lv.png"
+    },
+    {
+      "name": "Spotify·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_spotify_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "Spotify·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_spotify_chun_bai.png"
+    },
+    {
+      "name": "Spotify·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_spotify_style1.png"
+    },
+    {
+      "name": "Spotify·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_spotify_style2.png"
+    },
+    {
+      "name": "Spotify·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_spotify_style3.png"
+    },
+    {
+      "name": "Spotify·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_spotify_style4.png"
+    },
+    {
+      "name": "网易云音乐·珠光·勃艮第红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_wang_yi_yun_yin_yue_zhu_guang_bo_gen_di_hong.png"
+    },
+    {
+      "name": "网易云音乐·珠光·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_wang_yi_yun_yin_yue_zhu_guang_jing_dian_hong.png"
+    },
+    {
+      "name": "网易云音乐·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_wang_yi_yun_yin_yue_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "网易云音乐·透明·勃艮第红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_wang_yi_yun_yin_yue_tou_ming_bo_gen_di_hong.png"
+    },
+    {
+      "name": "网易云音乐·透明·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_wang_yi_yun_yin_yue_tou_ming_jing_dian_hong.png"
+    },
+    {
+      "name": "网易云音乐·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_wang_yi_yun_yin_yue_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "网易云音乐·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_wang_yi_yun_yin_yue_chun_bai.png"
+    },
+    {
+      "name": "网易云音乐·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_wang_yi_yun_yin_yue_style1.png"
+    },
+    {
+      "name": "网易云音乐·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_wang_yi_yun_yin_yue_style2.png"
+    },
+    {
+      "name": "网易云音乐·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_wang_yi_yun_yin_yue_style4.png"
+    },
+    {
+      "name": "夏恩音源·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_xia_en_yin_yuan_style1.png"
+    },
+    {
+      "name": "夏恩音源·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_xia_en_yin_yuan_style2.png"
+    },
+    {
+      "name": "夏恩音源·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_xia_en_yin_yuan_style3.png"
+    },
+    {
+      "name": "夏恩音源·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_xia_en_yin_yuan_style4.png"
+    },
+    {
+      "name": "音乐·样式1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_yin_yue_style1.png"
+    },
+    {
+      "name": "音乐·样式2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_yin_yue_style2.png"
+    },
+    {
+      "name": "音乐·样式3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_yin_yue_style3.png"
+    },
+    {
+      "name": "音乐·样式4",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_yin_yue_style4.png"
+    },
+    {
+      "name": "YouTube Music·珠光·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_youtube_music_zhu_guang_qing_kong_lan.png"
+    },
+    {
+      "name": "YouTube Music·珠光·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_youtube_music_zhu_guang_jing_dian_hong.png"
+    },
+    {
+      "name": "YouTube Music·珠光·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_youtube_music_zhu_guang_yuan_wei_zi.png"
+    },
+    {
+      "name": "YouTube Music·透明·晴空蓝",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_youtube_music_tou_ming_qing_kong_lan.png"
+    },
+    {
+      "name": "YouTube Music·透明·经典红",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_youtube_music_tou_ming_jing_dian_hong.png"
+    },
+    {
+      "name": "YouTube Music·透明·鸢尾紫",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_youtube_music_tou_ming_yuan_wei_zi.png"
+    },
+    {
+      "name": "YouTube Music·纯白",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_youtube_music_chun_bai.png"
+    }
+  ]
+}
