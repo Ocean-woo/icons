@@ -309,6 +309,30 @@
     {
       "name": "阳光·透明",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_yang_guang_tp.png"
+    },
+    {
+      "name": "大陆综艺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_variety_cn.png"
+    },
+    {
+      "name": "香港综艺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_variety_hk.png"
+    },
+    {
+      "name": "韩国综艺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_variety_kr.png"
+    },
+    {
+      "name": "日本综艺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_variety_jp.png"
+    },
+    {
+      "name": "台湾综艺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_variety_tw.png"
+    },
+    {
+      "name": "欧美综艺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_variety_west.png"
     }
   ]
 }
