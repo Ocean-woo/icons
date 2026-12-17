@@ -1,0 +1,406 @@
+{
+  "name": "Rex·国际电视台",
+  "description": "日本、韩国、美国电视台台标，共 100 个（日本 28、韩国 21、美国 51）；透明底官方台标；2026-12-17",
+  "icons": [
+    {
+      "name": "NHK 综合",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_nhk_g.png"
+    },
+    {
+      "name": "NHK Eテレ",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_nhk_e.png"
+    },
+    {
+      "name": "NHK BS",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_nhk_bs.png"
+    },
+    {
+      "name": "NHK World-Japan",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_nhk_world.png"
+    },
+    {
+      "name": "日本电视台 NTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_ntv.png"
+    },
+    {
+      "name": "TBS 电视台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_tbs.png"
+    },
+    {
+      "name": "富士电视台 Fuji TV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_fuji.png"
+    },
+    {
+      "name": "朝日电视台 TV Asahi",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_asahi.png"
+    },
+    {
+      "name": "东京电视台 TV Tokyo",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_tv_tokyo.png"
+    },
+    {
+      "name": "TOKYO MX",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_tokyo_mx.png"
+    },
+    {
+      "name": "ABC 朝日放送",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_abc.png"
+    },
+    {
+      "name": "MBS 每日放送",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_mbs.png"
+    },
+    {
+      "name": "关西电视台 KTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_ktv.png"
+    },
+    {
+      "name": "读卖电视台 YTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_ytv.png"
+    },
+    {
+      "name": "WOWOW",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_wowow.png"
+    },
+    {
+      "name": "WOWOW Prime",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_wowow_prime.png"
+    },
+    {
+      "name": "WOWOW Live",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_wowow_live.png"
+    },
+    {
+      "name": "WOWOW Cinema",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_wowow_cinema.png"
+    },
+    {
+      "name": "BS11",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_bs11.png"
+    },
+    {
+      "name": "BS12 トゥエルビ",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_bs12.png"
+    },
+    {
+      "name": "BS 日テレ",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_bs_nittele.png"
+    },
+    {
+      "name": "BS 朝日",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_bs_asahi.png"
+    },
+    {
+      "name": "BS-TBS",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_bs_tbs.png"
+    },
+    {
+      "name": "BS フジ",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_bs_fuji.png"
+    },
+    {
+      "name": "AT-X",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_atx.png"
+    },
+    {
+      "name": "Animax",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_animax.png"
+    },
+    {
+      "name": "Kids Station",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_kids_station.png"
+    },
+    {
+      "name": "时代剧专门频道",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_jp_jidaigeki.png"
+    },
+    {
+      "name": "KBS 1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_kbs1.png"
+    },
+    {
+      "name": "KBS 2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_kbs2.png"
+    },
+    {
+      "name": "KBS World",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_kbs_world.png"
+    },
+    {
+      "name": "MBC",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_mbc.png"
+    },
+    {
+      "name": "SBS",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_sbs.png"
+    },
+    {
+      "name": "EBS",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_ebs.png"
+    },
+    {
+      "name": "tvN",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_tvn.png"
+    },
+    {
+      "name": "JTBC",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_jtbc.png"
+    },
+    {
+      "name": "OCN",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_ocn.png"
+    },
+    {
+      "name": "Mnet",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_mnet.png"
+    },
+    {
+      "name": "TV 朝鲜",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_tv_chosun.png"
+    },
+    {
+      "name": "MBN",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_mbn.png"
+    },
+    {
+      "name": "ENA",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_ena.png"
+    },
+    {
+      "name": "YTN",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_ytn.png"
+    },
+    {
+      "name": "SBS Plus",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_sbs_plus.png"
+    },
+    {
+      "name": "KBS Joy",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_kbs_joy.png"
+    },
+    {
+      "name": "MBC Every1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_mbc_every1.png"
+    },
+    {
+      "name": "JTBC2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_jtbc2.png"
+    },
+    {
+      "name": "Arirang TV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_arirang.png"
+    },
+    {
+      "name": "Tooniverse",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_tooniverse.png"
+    },
+    {
+      "name": "SPOTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_kr_spotv.png"
+    },
+    {
+      "name": "ABC",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_abc.png"
+    },
+    {
+      "name": "NBC",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_nbc.png"
+    },
+    {
+      "name": "CBS",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_cbs.png"
+    },
+    {
+      "name": "FOX",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_fox.png"
+    },
+    {
+      "name": "The CW",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_cw.png"
+    },
+    {
+      "name": "PBS",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_pbs.png"
+    },
+    {
+      "name": "CNN",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_cnn.png"
+    },
+    {
+      "name": "Fox News",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_fox_news.png"
+    },
+    {
+      "name": "MSNBC",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_msnbc.png"
+    },
+    {
+      "name": "CNBC",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_cnbc.png"
+    },
+    {
+      "name": "Bloomberg TV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_bloomberg.png"
+    },
+    {
+      "name": "CBS News",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_cbs_news.png"
+    },
+    {
+      "name": "ABC News",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_abc_news.png"
+    },
+    {
+      "name": "NBC News",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_nbc_news.png"
+    },
+    {
+      "name": "C-SPAN",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_cspan.png"
+    },
+    {
+      "name": "HBO",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_hbo.png"
+    },
+    {
+      "name": "Showtime",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_showtime.png"
+    },
+    {
+      "name": "Starz",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_starz.png"
+    },
+    {
+      "name": "AMC",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_amc.png"
+    },
+    {
+      "name": "FX",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_fx.png"
+    },
+    {
+      "name": "FXX",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_fxx.png"
+    },
+    {
+      "name": "TNT",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_tnt.png"
+    },
+    {
+      "name": "TBS",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_tbs.png"
+    },
+    {
+      "name": "USA Network",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_usa.png"
+    },
+    {
+      "name": "Syfy",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_syfy.png"
+    },
+    {
+      "name": "Bravo",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_bravo.png"
+    },
+    {
+      "name": "Paramount Network",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_paramount.png"
+    },
+    {
+      "name": "Hallmark Channel",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_hallmark.png"
+    },
+    {
+      "name": "Lifetime",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_lifetime.png"
+    },
+    {
+      "name": "A&E",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_ae.png"
+    },
+    {
+      "name": "Comedy Central",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_comedy_central.png"
+    },
+    {
+      "name": "MTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_mtv.png"
+    },
+    {
+      "name": "VH1",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_vh1.png"
+    },
+    {
+      "name": "Discovery",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_discovery.png"
+    },
+    {
+      "name": "National Geographic",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_natgeo.png"
+    },
+    {
+      "name": "History",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_history.png"
+    },
+    {
+      "name": "TLC",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_tlc.png"
+    },
+    {
+      "name": "HGTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_hgtv.png"
+    },
+    {
+      "name": "Food Network",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_food_network.png"
+    },
+    {
+      "name": "Animal Planet",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_animal_planet.png"
+    },
+    {
+      "name": "Disney Channel",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_disney_channel.png"
+    },
+    {
+      "name": "Nickelodeon",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_nickelodeon.png"
+    },
+    {
+      "name": "Cartoon Network",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_cartoon_network.png"
+    },
+    {
+      "name": "Adult Swim",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_adult_swim.png"
+    },
+    {
+      "name": "ESPN",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_espn.png"
+    },
+    {
+      "name": "ESPN2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_espn2.png"
+    },
+    {
+      "name": "Fox Sports 1（FS1）",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_fs1.png"
+    },
+    {
+      "name": "NFL Network",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_nfl_network.png"
+    },
+    {
+      "name": "NBA TV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_nba_tv.png"
+    },
+    {
+      "name": "MLB Network",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_mlb_network.png"
+    },
+    {
+      "name": "NHL Network",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_nhl_network.png"
+    }
+  ]
+}

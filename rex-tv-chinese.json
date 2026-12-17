@@ -1,0 +1,522 @@
+{
+  "name": "Rex·华语电视台",
+  "description": "中国大陆、香港、澳门、台湾电视台台标，共 129 个（大陆 63、香港 18、澳门 7、台湾 41）；透明底官方台标；2026-12-17",
+  "icons": [
+    {
+      "name": "CCTV-1 综合",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv1.png"
+    },
+    {
+      "name": "CCTV-2 财经",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv2.png"
+    },
+    {
+      "name": "CCTV-3 综艺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv3.png"
+    },
+    {
+      "name": "CCTV-4 中文国际",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv4.png"
+    },
+    {
+      "name": "CCTV-5 体育",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv5.png"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv5plus.png"
+    },
+    {
+      "name": "CCTV-6 电影",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv6.png"
+    },
+    {
+      "name": "CCTV-7 国防军事",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv7.png"
+    },
+    {
+      "name": "CCTV-8 电视剧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv8.png"
+    },
+    {
+      "name": "CCTV-9 纪录",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv9.png"
+    },
+    {
+      "name": "CCTV-10 科教",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv10.png"
+    },
+    {
+      "name": "CCTV-11 戏曲",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv11.png"
+    },
+    {
+      "name": "CCTV-12 社会与法",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv12.png"
+    },
+    {
+      "name": "CCTV-13 新闻",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv13.png"
+    },
+    {
+      "name": "CCTV-14 少儿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv14.png"
+    },
+    {
+      "name": "CCTV-15 音乐",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv15.png"
+    },
+    {
+      "name": "CCTV-16 奥林匹克",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv16.png"
+    },
+    {
+      "name": "CCTV-17 农业农村",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv17.png"
+    },
+    {
+      "name": "CCTV-4K 超高清",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv4k.png"
+    },
+    {
+      "name": "CCTV-8K 超高清",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cctv8k.png"
+    },
+    {
+      "name": "CGTN",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cgtn.png"
+    },
+    {
+      "name": "CGTN 纪录",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_cgtn_doc.png"
+    },
+    {
+      "name": "湖南卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_hunan.png"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_zhejiang.png"
+    },
+    {
+      "name": "江苏卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_jiangsu.png"
+    },
+    {
+      "name": "东方卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_dongfang.png"
+    },
+    {
+      "name": "北京卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_beijing.png"
+    },
+    {
+      "name": "广东卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_guangdong.png"
+    },
+    {
+      "name": "深圳卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_shenzhen.png"
+    },
+    {
+      "name": "安徽卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_anhui.png"
+    },
+    {
+      "name": "山东卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_shandong.png"
+    },
+    {
+      "name": "天津卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_tianjin.png"
+    },
+    {
+      "name": "四川卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_sichuan.png"
+    },
+    {
+      "name": "重庆卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_chongqing.png"
+    },
+    {
+      "name": "湖北卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_hubei.png"
+    },
+    {
+      "name": "河南卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_henan.png"
+    },
+    {
+      "name": "辽宁卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_liaoning.png"
+    },
+    {
+      "name": "黑龙江卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_heilongjiang.png"
+    },
+    {
+      "name": "吉林卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_jilin.png"
+    },
+    {
+      "name": "江西卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_jiangxi.png"
+    },
+    {
+      "name": "东南卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_dongnan.png"
+    },
+    {
+      "name": "厦门卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_xiamen.png"
+    },
+    {
+      "name": "海南卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_hainan.png"
+    },
+    {
+      "name": "陕西卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_shaanxi.png"
+    },
+    {
+      "name": "云南卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_yunnan.png"
+    },
+    {
+      "name": "贵州卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_guizhou.png"
+    },
+    {
+      "name": "广西卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_guangxi.png"
+    },
+    {
+      "name": "河北卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_hebei.png"
+    },
+    {
+      "name": "山西卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_shanxi.png"
+    },
+    {
+      "name": "内蒙古卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_neimenggu.png"
+    },
+    {
+      "name": "甘肃卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_gansu.png"
+    },
+    {
+      "name": "青海卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_qinghai.png"
+    },
+    {
+      "name": "宁夏卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_ningxia.png"
+    },
+    {
+      "name": "新疆卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_xinjiang.png"
+    },
+    {
+      "name": "西藏卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_xizang.png"
+    },
+    {
+      "name": "金鹰卡通",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_jinying_cartoon.png"
+    },
+    {
+      "name": "卡酷少儿",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_kaku.png"
+    },
+    {
+      "name": "三沙卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_sansha.png"
+    },
+    {
+      "name": "兵团卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_bingtuan.png"
+    },
+    {
+      "name": "延边卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_yanbian.png"
+    },
+    {
+      "name": "南方卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_nanfang.png"
+    },
+    {
+      "name": "海峡卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_haixia.png"
+    },
+    {
+      "name": "大湾区卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_cn_dawanqu.png"
+    },
+    {
+      "name": "TVB 翡翠台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_tvb_jade.png"
+    },
+    {
+      "name": "TVB 明珠台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_tvb_pearl.png"
+    },
+    {
+      "name": "TVB 无线新闻台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_tvb_news.png"
+    },
+    {
+      "name": "TVB Plus",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_tvb_plus.png"
+    },
+    {
+      "name": "TVB J2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_tvb_j2.png"
+    },
+    {
+      "name": "ViuTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_viutv.png"
+    },
+    {
+      "name": "ViuTV 6",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_viutv_six.png"
+    },
+    {
+      "name": "HOY TV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_hoy_tv.png"
+    },
+    {
+      "name": "HOY 资讯台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_hoy_info.png"
+    },
+    {
+      "name": "港台电视 31（RTHK 31）",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_rthk31.png"
+    },
+    {
+      "name": "港台电视 32（RTHK 32）",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_rthk32.png"
+    },
+    {
+      "name": "凤凰卫视中文台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_phoenix_chinese.png"
+    },
+    {
+      "name": "凤凰卫视资讯台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_phoenix_info.png"
+    },
+    {
+      "name": "凤凰卫视香港台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_phoenix_hk.png"
+    },
+    {
+      "name": "Now 新闻台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_now_news.png"
+    },
+    {
+      "name": "有线新闻台（i-CABLE）",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_icable_news.png"
+    },
+    {
+      "name": "星空卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_star_chinese.png"
+    },
+    {
+      "name": "香港卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_hk_hks.png"
+    },
+    {
+      "name": "澳广视 TDM",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_mo_tdm.png"
+    },
+    {
+      "name": "澳视澳门",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_mo_tdm_oumun.png"
+    },
+    {
+      "name": "TDM 澳门资讯",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_mo_tdm_info.png"
+    },
+    {
+      "name": "TDM 澳门综艺",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_mo_tdm_ent.png"
+    },
+    {
+      "name": "TDM 澳视葡文（Canal Macau）",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_mo_canal_macau.png"
+    },
+    {
+      "name": "澳门莲花卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_mo_lotus.png"
+    },
+    {
+      "name": "澳亚卫视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_mo_mastv.png"
+    },
+    {
+      "name": "台视 TTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_ttv.png"
+    },
+    {
+      "name": "中视 CTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_ctv.png"
+    },
+    {
+      "name": "华视 CTS",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_cts.png"
+    },
+    {
+      "name": "民视 FTV",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_ftv.png"
+    },
+    {
+      "name": "公视 PTS",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_pts.png"
+    },
+    {
+      "name": "TVBS",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_tvbs.png"
+    },
+    {
+      "name": "TVBS 新闻台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_tvbs_news.png"
+    },
+    {
+      "name": "TVBS 欢乐台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_tvbs_ent.png"
+    },
+    {
+      "name": "东森综合台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_ebc_variety.png"
+    },
+    {
+      "name": "东森新闻台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_ebc_news.png"
+    },
+    {
+      "name": "东森戏剧台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_ebc_drama.png"
+    },
+    {
+      "name": "东森电影台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_ebc_movies.png"
+    },
+    {
+      "name": "东森洋片台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_ebc_western.png"
+    },
+    {
+      "name": "东森超视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_ebc_super.png"
+    },
+    {
+      "name": "东森财经新闻台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_ebc_financial.png"
+    },
+    {
+      "name": "三立台湾台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_set_taiwan.png"
+    },
+    {
+      "name": "三立都会台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_set_metro.png"
+    },
+    {
+      "name": "三立新闻台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_set_news.png"
+    },
+    {
+      "name": "八大第一台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_gtv_one.png"
+    },
+    {
+      "name": "八大综合台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_gtv_variety.png"
+    },
+    {
+      "name": "八大戏剧台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_gtv_drama.png"
+    },
+    {
+      "name": "八大娱乐台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_gtv_ent.png"
+    },
+    {
+      "name": "纬来日本台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_vl_japanese.png"
+    },
+    {
+      "name": "纬来体育台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_vl_sports.png"
+    },
+    {
+      "name": "纬来电影台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_vl_movies.png"
+    },
+    {
+      "name": "纬来戏剧台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_vl_drama.png"
+    },
+    {
+      "name": "纬来综合台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_vl_ontv.png"
+    },
+    {
+      "name": "中天新闻台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_cti_news.png"
+    },
+    {
+      "name": "中天综合台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_cti_variety.png"
+    },
+    {
+      "name": "中天娱乐台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_cti_ent.png"
+    },
+    {
+      "name": "年代新闻台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_era_news.png"
+    },
+    {
+      "name": "年代 MUCH 台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_era_much.png"
+    },
+    {
+      "name": "非凡新闻台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_unique_news.png"
+    },
+    {
+      "name": "壹电视新闻台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_next_news.png"
+    },
+    {
+      "name": "镜电视新闻台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_mirror_news.png"
+    },
+    {
+      "name": "大爱电视",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_daai.png"
+    },
+    {
+      "name": "爱尔达电视 ELTA",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_elta.png"
+    },
+    {
+      "name": "爱尔达体育 1 台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_elta_sports.png"
+    },
+    {
+      "name": "靖天综合台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_jing_tian.png"
+    },
+    {
+      "name": "民视新闻台",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_ftv_news.png"
+    },
+    {
+      "name": "TaiwanPlus",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_tw_taiwanplus.png"
+    }
+  ]
+}

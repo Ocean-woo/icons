@@ -1,6 +1,6 @@
 {
   "name": "Rex·网盘与工具",
-  "description": "网盘、媒体库工具、订阅与 AI 工具图标，共 78 个；整合自 罐罐、sooyaaabo、ginibond、huangxd；2026-12-17",
+  "description": "网盘、媒体库工具、订阅与 AI 工具图标，共 117 个；整合自 罐罐、sooyaaabo、ginibond、huangxd；2026-12-17",
   "icons": [
     {
       "name": "115 网盘·样式1",
@@ -313,6 +313,162 @@
     {
       "name": "移动云盘",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_yi_dong_yun_pan.png"
+    },
+    {
+      "name": "UC网盘",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_uc_wang_pan.png"
+    },
+    {
+      "name": "城通网盘",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_ctfile.png"
+    },
+    {
+      "name": "PikPak",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_pikpak.png"
+    },
+    {
+      "name": "腾讯微云",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_weiyun.png"
+    },
+    {
+      "name": "华为云空间",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_huawei_cloud.png"
+    },
+    {
+      "name": "小米云服务",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_xiaomi_cloud.png"
+    },
+    {
+      "name": "文叔叔",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_wenshushu.png"
+    },
+    {
+      "name": "飞书云文档",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_feishu.png"
+    },
+    {
+      "name": "钉钉云盘",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_dingtalk.png"
+    },
+    {
+      "name": "iCloud Drive",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_icloud_drive.png"
+    },
+    {
+      "name": "MEGA",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_mega.png"
+    },
+    {
+      "name": "Box",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_box.png"
+    },
+    {
+      "name": "pCloud",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_pcloud.png"
+    },
+    {
+      "name": "Proton Drive",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_proton_drive.png"
+    },
+    {
+      "name": "TeraBox",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_terabox.png"
+    },
+    {
+      "name": "MediaFire",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_mediafire.png"
+    },
+    {
+      "name": "Sync.com",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_sync_com.png"
+    },
+    {
+      "name": "Icedrive",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_icedrive.png"
+    },
+    {
+      "name": "Tresorit",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_tresorit.png"
+    },
+    {
+      "name": "Internxt",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_internxt.png"
+    },
+    {
+      "name": "Koofr",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_koofr.png"
+    },
+    {
+      "name": "Filen",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_filen.png"
+    },
+    {
+      "name": "Yandex Disk",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_yandex_disk.png"
+    },
+    {
+      "name": "Mail.ru Cloud",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_mailru_cloud.png"
+    },
+    {
+      "name": "Backblaze B2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_backblaze_b2.png"
+    },
+    {
+      "name": "Cloudflare R2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_cloudflare_r2.png"
+    },
+    {
+      "name": "Amazon S3",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_amazon_s3.png"
+    },
+    {
+      "name": "Wasabi",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_wasabi.png"
+    },
+    {
+      "name": "Storj",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_storj.png"
+    },
+    {
+      "name": "CloudDrive2",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_clouddrive2.png"
+    },
+    {
+      "name": "Nextcloud",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_nextcloud.png"
+    },
+    {
+      "name": "ownCloud",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_owncloud.png"
+    },
+    {
+      "name": "Seafile",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_seafile.png"
+    },
+    {
+      "name": "Cloudreve",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_cloudreve.png"
+    },
+    {
+      "name": "FileBrowser",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_filebrowser.png"
+    },
+    {
+      "name": "QNAP 威联通",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_qnap.png"
+    },
+    {
+      "name": "极空间",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_zspace.png"
+    },
+    {
+      "name": "绿联云",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_ugreen.png"
+    },
+    {
+      "name": "Rclone",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_rclone.png"
     }
   ]
 }
