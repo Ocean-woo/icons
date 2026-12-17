@@ -1,6 +1,6 @@
 {
   "name": "Rex·JAV 厂牌片商",
-  "description": "日本厂牌片商 logo，共 99 个；整合自 PDBLogo、ginibond、自制；2026-12-17",
+  "description": "日本厂牌片商 logo，共 115 个；整合自 PDBLogo、ginibond、自制；2026-12-17；2026-12-17 新增 16 个透明底版本",
   "icons": [
     {
       "name": "S1 NO.1 STYLE",
@@ -397,6 +397,70 @@
     {
       "name": "OFSD",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_javmaker_ofsd.png"
+    },
+    {
+      "name": "S1 NO.1 STYLE·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_s1_tp.png"
+    },
+    {
+      "name": "S1 NO.1 STYLE·另版·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_javmaker_s1_no_1_style_ling_ban_tp.png"
+    },
+    {
+      "name": "Natural High·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_naturalhigh_tp.png"
+    },
+    {
+      "name": "ATOM·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_atom_tp.png"
+    },
+    {
+      "name": "BAZOOKA·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_bazooka_tp.png"
+    },
+    {
+      "name": "million·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_million_tp.png"
+    },
+    {
+      "name": "宇宙企画·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_uchukikaku_tp.png"
+    },
+    {
+      "name": "ナンパHEAVEN·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_nanpaheaven_tp.png"
+    },
+    {
+      "name": "MAGIC·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_magic_tp.png"
+    },
+    {
+      "name": "ラグジュTV·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_luxutv_tp.png"
+    },
+    {
+      "name": "ラグジュTV·另版·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_javmaker_tv_ling_ban_tp.png"
+    },
+    {
+      "name": "MARRION·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_marrion_tp.png"
+    },
+    {
+      "name": "乱丸·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_ranmaru_tp.png"
+    },
+    {
+      "name": "現代ミステリア·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_mysteria_tp.png"
+    },
+    {
+      "name": "本中 HonNaka·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_honnaka_tp.png"
+    },
+    {
+      "name": "KARMA·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/Av_karma_tp.png"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Rex·短视频与直播",
-  "description": "短视频、短剧与直播平台图标，共 101 个；整合自 Speedo、罐罐、ginibond，新增短剧平台 26 个；2026-12-17",
+  "description": "短视频、短剧与直播平台图标，共 120 个；整合自 Speedo、罐罐、ginibond，新增短剧平台 26 个；2026-12-17；2026-12-17 新增 19 个透明底版本",
   "icons": [
     {
       "name": "抖音·珠光·冰川青",
@@ -405,6 +405,98 @@
     {
       "name": "StardustTV",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_stardust.png"
+    },
+    {
+      "name": "河马剧场·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_hema_tp.png"
+    },
+    {
+      "name": "九州短剧·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_jiuzhou_tp.png"
+    },
+    {
+      "name": "FlexTV·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_flextv_tp.png"
+    },
+    {
+      "name": "FlickReels·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_flickreels_tp.png"
+    },
+    {
+      "name": "My Drama·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_mydrama_tp.png"
+    },
+    {
+      "name": "繁花剧场·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_fanhua_tp.png"
+    },
+    {
+      "name": "麦萌短剧·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_maimeng_tp.png"
+    },
+    {
+      "name": "麦芽短剧·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_maiya_tp.png"
+    },
+    {
+      "name": "好看免费短剧·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_haokan_tp.png"
+    },
+    {
+      "name": "山海短剧·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_shanhai_tp.png"
+    },
+    {
+      "name": "心动短剧·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_xindong_tp.png"
+    },
+    {
+      "name": "七猫短剧·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_qimao_tp.png"
+    },
+    {
+      "name": "DramaBox·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dramabox_tp.png"
+    },
+    {
+      "name": "DramaWave·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_dramawave_tp.png"
+    },
+    {
+      "name": "MoboReels·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_moboreels_tp.png"
+    },
+    {
+      "name": "NetShort·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_netshort_tp.png"
+    },
+    {
+      "name": "Sereal+·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_sereal_tp.png"
+    },
+    {
+      "name": "ShortMax·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_shortmax_tp.png"
+    },
+    {
+      "name": "StardustTV·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_stardust_tp.png"
+    },
+    {
+      "name": "围观短剧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_weiguan.png"
+    },
+    {
+      "name": "围观短剧·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_weiguan_tp.png"
+    },
+    {
+      "name": "火龙短剧",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_huolong.png"
+    },
+    {
+      "name": "火龙短剧·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_short_huolong_tp.png"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Rex·播放器",
-  "description": "Rex、Emby、Jellyfin、Plex、APTV、Infuse、VidHub、SenPlayer 等播放器图标，共 57 个；整合自 罐罐、sooyaaabo、ginibond、huangxd，新增 28 个官方播放器图标；2026-12-17",
+  "description": "Rex、Emby、Jellyfin、Plex、APTV、Infuse、VidHub、SenPlayer 等播放器图标，共 79 个；整合自 罐罐、sooyaaabo、ginibond、huangxd，新增 28 个官方播放器图标；2026-12-17；2026-12-17 新增 22 个透明底版本",
   "icons": [
     {
       "name": "APTV·样式1",
@@ -229,6 +229,94 @@
     {
       "name": "Fladder",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_fladder.png"
+    },
+    {
+      "name": "VidHub·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_vidhub_tp.png"
+    },
+    {
+      "name": "SenPlayer·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_senplayer_tp.png"
+    },
+    {
+      "name": "nPlayer·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_nplayer_tp.png"
+    },
+    {
+      "name": "网易爆米花 Filmly·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_netease_baomihua_tp.png"
+    },
+    {
+      "name": "飞牛播放器·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_feiniu_player_tp.png"
+    },
+    {
+      "name": "AfuseKt·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_afusekt_tp.png"
+    },
+    {
+      "name": "Moonfin·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_moonfin_tp.png"
+    },
+    {
+      "name": "1K播放器·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_1kplayer_tp.png"
+    },
+    {
+      "name": "KMPlayer·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_kmplayer_tp.png"
+    },
+    {
+      "name": "iPlayTV·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_iplaytv_tp.png"
+    },
+    {
+      "name": "IPTVX·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_iptvx_tp.png"
+    },
+    {
+      "name": "绿联云·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_ugreen_cloud_tp.png"
+    },
+    {
+      "name": "DS video 群晖·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_ds_video_tp.png"
+    },
+    {
+      "name": "Conflux·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_conflux_tp.png"
+    },
+    {
+      "name": "OmniPlayer·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_omniplayer_tp.png"
+    },
+    {
+      "name": "Swiftfin·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_swiftfin_tp.png"
+    },
+    {
+      "name": "Streamyfin·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_streamyfin_tp.png"
+    },
+    {
+      "name": "iPlay·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_iplay_tp.png"
+    },
+    {
+      "name": "VLC·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_vlc_tp.png"
+    },
+    {
+      "name": "Outplayer·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_outplayer_tp.png"
+    },
+    {
+      "name": "zFuse·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_zfuse_tp.png"
+    },
+    {
+      "name": "极空间·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_player_zspace_tp.png"
     }
   ]
 }

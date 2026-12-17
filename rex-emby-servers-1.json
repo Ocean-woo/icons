@@ -1,6 +1,6 @@
 {
   "name": "Rex·Emby 服务器（一）",
-  "description": "社区 Emby 服务器 logo，按名称排序第 1 部分，共 399 个；整合自 sooyaaabo、ginibond、huangxd；2026-12-17",
+  "description": "社区 Emby 服务器 logo，按名称排序第 1 部分，共 406 个；整合自 sooyaaabo、ginibond、huangxd；2026-12-17；2026-12-17 新增 7 个透明底版本",
   "icons": [
     {
       "name": "0_gikerwan",
@@ -1597,6 +1597,34 @@
     {
       "name": "假日飞行家 JMS·3",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_jia_ri_fei_xing_jia_jms_3.png"
+    },
+    {
+      "name": "大宝 TV·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_da_bao_tv_tp.png"
+    },
+    {
+      "name": "大西瓜·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_da_xi_gua_tp.png"
+    },
+    {
+      "name": "DHR·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_dhr_tp.png"
+    },
+    {
+      "name": "Dusky·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_dusky_tp.png"
+    },
+    {
+      "name": "empn·1·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_empn_1_tp.png"
+    },
+    {
+      "name": "empn·2·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_empn_2_tp.png"
+    },
+    {
+      "name": "沪上阿姨·2·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_hu_shang_a_yi_2_tp.png"
     }
   ]
 }

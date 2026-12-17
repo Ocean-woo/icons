@@ -1,6 +1,6 @@
 {
   "name": "Rex·国际电视台",
-  "description": "日本、韩国、美国电视台台标，共 100 个（日本 28、韩国 21、美国 51）；透明底官方台标；2026-12-17",
+  "description": "日本、韩国、美国电视台台标，共 101 个（日本 28、韩国 21、美国 51）；透明底官方台标；2026-12-17；2026-12-17 新增 1 个透明底版本",
   "icons": [
     {
       "name": "NHK 综合",
@@ -401,6 +401,10 @@
     {
       "name": "NHL Network",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_nhl_network.png"
+    },
+    {
+      "name": "Fox News·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/tv_us_fox_news_tp.png"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Rex·JAV 站点",
-  "description": "JAV 站点图标，共 92 个；整合自 Speedo、PDBLogo、ginibond、huangxd、自制；2026-12-17",
+  "description": "JAV 站点图标，共 96 个；整合自 Speedo、PDBLogo、ginibond、huangxd、自制；2026-12-17；2026-12-17 新增 4 个透明底版本",
   "icons": [
     {
       "name": "JavBus",
@@ -369,6 +369,22 @@
     {
       "name": "Tokyo-Hot",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_javsite_tokyo_hot.png"
+    },
+    {
+      "name": "SupJav·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/supjav_tp.png"
+    },
+    {
+      "name": "BuzzAV·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/buzzav_tp.png"
+    },
+    {
+      "name": "JavDay·另版·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_javsite_javday_ling_ban_tp.png"
+    },
+    {
+      "name": "JavDB·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/javdb_tp.png"
     }
   ]
 }
