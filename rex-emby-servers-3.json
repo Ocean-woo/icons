@@ -1,6 +1,6 @@
 {
   "name": "Rex·Emby 服务器（三）",
-  "description": "社区 Emby 服务器 logo，按名称排序第 3 部分，共 397 个；整合自 sooyaaabo、ginibond、huangxd；2026-12-17",
+  "description": "社区 Emby 服务器 logo，按名称排序第 3 部分，共 408 个；整合自 sooyaaabo、ginibond、huangxd；2026-12-17；2026-12-17 新增 11 个透明底版本",
   "icons": [
     {
       "name": "Roc·1",
@@ -1589,6 +1589,50 @@
     {
       "name": "Zox Free·2",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_zox_free_2.png"
+    },
+    {
+      "name": "Sakura Embyboss·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_sakura_embyboss_tp.png"
+    },
+    {
+      "name": "SeeX·1·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_seex_1_tp.png"
+    },
+    {
+      "name": "SeeX·2·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_seex_2_tp.png"
+    },
+    {
+      "name": "Spacek·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_spacek_tp.png"
+    },
+    {
+      "name": "Sport·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_sport_tp.png"
+    },
+    {
+      "name": "桃气科技·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_tao_qi_ke_ji_tp.png"
+    },
+    {
+      "name": "TreeDiagram·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_treediagram_tp.png"
+    },
+    {
+      "name": "UHD·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_uhd_tp.png"
+    },
+    {
+      "name": "一起乐呵·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_yi_qi_le_he_tp.png"
+    },
+    {
+      "name": "Zn 存档·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_zn_cun_dang_tp.png"
+    },
+    {
+      "name": "Zn 存档·影视库·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_zn_cun_dang_ying_shi_ku_tp.png"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Rex·音乐与音源",
-  "description": "音乐平台与音源图标，共 182 个；整合自 Speedo、罐罐；2026-12-17；2026-12-17 新增 43 个主流音乐平台",
+  "description": "音乐平台与音源图标，共 202 个；整合自 Speedo、罐罐；2026-12-17；2026-12-17 新增 43 个主流音乐平台；2026-12-17 新增 20 个透明底版本",
   "icons": [
     {
       "name": "Apple Music·珠光·晴空蓝",
@@ -729,6 +729,86 @@
     {
       "name": "VIBE",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_vibe.png"
+    },
+    {
+      "name": "唱吧·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_changba_tp.png"
+    },
+    {
+      "name": "全民K歌·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_quan_min_k_ge_tp.png"
+    },
+    {
+      "name": "5sing·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_5sing_tp.png"
+    },
+    {
+      "name": "街声 StreetVoice·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_streetvoice_tp.png"
+    },
+    {
+      "name": "TIDAL·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_tidal_tp.png"
+    },
+    {
+      "name": "Qobuz·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_qobuz_tp.png"
+    },
+    {
+      "name": "Audiomack·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_audiomack_tp.png"
+    },
+    {
+      "name": "Mixcloud·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mixcloud_tp.png"
+    },
+    {
+      "name": "Plexamp·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_plexamp_tp.png"
+    },
+    {
+      "name": "JioSaavn·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_jiosaavn_tp.png"
+    },
+    {
+      "name": "Rakuten Music·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_rakuten_music_tp.png"
+    },
+    {
+      "name": "dヒッツ·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_dhits_tp.png"
+    },
+    {
+      "name": "OTOTOY·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_ototoy_tp.png"
+    },
+    {
+      "name": "Genie Music·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_genie_music_tp.png"
+    },
+    {
+      "name": "FLO·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_flo_tp.png"
+    },
+    {
+      "name": "小米音乐·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_xiaomi_music_tp.png"
+    },
+    {
+      "name": "JOOX·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_joox_tp.png"
+    },
+    {
+      "name": "Roon·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_roon_tp.png"
+    },
+    {
+      "name": "mora·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_mora_tp.png"
+    },
+    {
+      "name": "VIBE·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_music_vibe_tp.png"
     }
   ]
 }

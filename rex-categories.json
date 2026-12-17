@@ -1,6 +1,6 @@
 {
   "name": "Rex·分类与通用",
-  "description": "分类与通用图标（18+、电影、剧集、儿童、BL/GL 等），共 75 个；整合自 Speedo、罐罐、ginibond、huangxd；2026-12-17",
+  "description": "分类与通用图标（18+、电影、剧集、儿童、BL/GL 等），共 77 个；整合自 Speedo、罐罐、ginibond、huangxd；2026-12-17；2026-12-17 新增 2 个透明底版本",
   "icons": [
     {
       "name": "18+·1",
@@ -301,6 +301,14 @@
     {
       "name": "阳光",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_yang_guang.jpg"
+    },
+    {
+      "name": "Reddit·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_reddit_tp.png"
+    },
+    {
+      "name": "阳光·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cat_yang_guang_tp.png"
     }
   ]
 }

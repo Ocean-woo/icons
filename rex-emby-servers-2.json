@@ -1,6 +1,6 @@
 {
   "name": "Rex·Emby 服务器（二）",
-  "description": "社区 Emby 服务器 logo，按名称排序第 2 部分，共 398 个；整合自 sooyaaabo、ginibond、huangxd；2026-12-17",
+  "description": "社区 Emby 服务器 logo，按名称排序第 2 部分，共 400 个；整合自 sooyaaabo、ginibond、huangxd；2026-12-17；2026-12-17 新增 2 个透明底版本",
   "icons": [
     {
       "name": "极盗·1",
@@ -1593,6 +1593,14 @@
     {
       "name": "Robo·机器人·2",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_robo_ji_qi_ren_2.png"
+    },
+    {
+      "name": "July·1·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_july_1_tp.png"
+    },
+    {
+      "name": "QMS·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_emby_qms_tp.png"
     }
   ]
 }

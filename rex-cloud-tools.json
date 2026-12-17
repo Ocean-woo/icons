@@ -1,6 +1,6 @@
 {
   "name": "Rex·网盘与工具",
-  "description": "网盘、媒体库工具、订阅与 AI 工具图标，共 117 个；整合自 罐罐、sooyaaabo、ginibond、huangxd；2026-12-17",
+  "description": "网盘、媒体库工具、订阅与 AI 工具图标，共 144 个；整合自 罐罐、sooyaaabo、ginibond、huangxd；2026-12-17；2026-12-17 新增 27 个透明底版本",
   "icons": [
     {
       "name": "115 网盘·样式1",
@@ -469,6 +469,114 @@
     {
       "name": "Rclone",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_rclone.png"
+    },
+    {
+      "name": "Nicegram·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_nicegram_tp.png"
+    },
+    {
+      "name": "RevenueCat·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_revenuecat_tp.png"
+    },
+    {
+      "name": "ScriptHub·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_scripthub_tp.png"
+    },
+    {
+      "name": "SubStore·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_substore_tp.png"
+    },
+    {
+      "name": "城通网盘·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_ctfile_tp.png"
+    },
+    {
+      "name": "PikPak·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_pikpak_tp.png"
+    },
+    {
+      "name": "腾讯微云·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_weiyun_tp.png"
+    },
+    {
+      "name": "华为云空间·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_huawei_cloud_tp.png"
+    },
+    {
+      "name": "飞书云文档·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_feishu_tp.png"
+    },
+    {
+      "name": "Box·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_box_tp.png"
+    },
+    {
+      "name": "TeraBox·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_terabox_tp.png"
+    },
+    {
+      "name": "Sync.com·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_sync_com_tp.png"
+    },
+    {
+      "name": "Tresorit·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_tresorit_tp.png"
+    },
+    {
+      "name": "Koofr·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_koofr_tp.png"
+    },
+    {
+      "name": "HY2·1·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_hy2_1_tp.png"
+    },
+    {
+      "name": "HY2·2·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_hy2_2_tp.png"
+    },
+    {
+      "name": "HY2·3·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_hy2_3_tp.png"
+    },
+    {
+      "name": "URL·1·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_url_1_tp.png"
+    },
+    {
+      "name": "URL·2·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_url_2_tp.png"
+    },
+    {
+      "name": "URL·3·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_url_3_tp.png"
+    },
+    {
+      "name": "URL·4·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_tool_url_4_tp.png"
+    },
+    {
+      "name": "文叔叔·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_wenshushu_tp.png"
+    },
+    {
+      "name": "钉钉云盘·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_dingtalk_tp.png"
+    },
+    {
+      "name": "Icedrive·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_icedrive_tp.png"
+    },
+    {
+      "name": "Internxt·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_internxt_tp.png"
+    },
+    {
+      "name": "Yandex Disk·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_yandex_disk_tp.png"
+    },
+    {
+      "name": "Amazon S3·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_cloud_amazon_s3_tp.png"
     }
   ]
 }

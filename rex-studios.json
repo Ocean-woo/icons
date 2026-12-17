@@ -105,6 +105,22 @@
     {
       "name": "Warner Bros",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_warner_bros.png"
+    },
+    {
+      "name": "迷雾剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_miwu_juchang.png"
+    },
+    {
+      "name": "小逗剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_xiaodou_juchang.png"
+    },
+    {
+      "name": "白夜剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_baiye_juchang.png"
+    },
+    {
+      "name": "X剧场",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_studio_x_juchang.png"
     }
   ]
 }

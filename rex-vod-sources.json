@@ -1,6 +1,6 @@
 {
   "name": "Rex·点播资源站",
-  "description": "影视点播资源站与影视 App 图标，共 71 个；整合自 ginibond；2026-12-17",
+  "description": "影视点播资源站与影视 App 图标，共 73 个；整合自 ginibond；2026-12-17；2026-12-17 新增 2 个透明底版本",
   "icons": [
     {
       "name": "360 资源",
@@ -285,6 +285,14 @@
     {
       "name": "最大资源",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_vod_zui_da_zi_yuan.png"
+    },
+    {
+      "name": "4K 资源·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_vod_4k_zi_yuan_tp.png"
+    },
+    {
+      "name": "牛牛资源·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_vod_niu_niu_zi_yuan_tp.png"
     }
   ]
 }

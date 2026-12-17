@@ -1,6 +1,6 @@
 {
   "name": "Rex·影视平台",
-  "description": "国内外影视平台与流媒体图标，共 261 个；整合自 Speedo、罐罐、ginibond、huangxd，新增海外平台 50 个；2026-12-17",
+  "description": "国内外影视平台与流媒体图标，共 276 个；整合自 Speedo、罐罐、ginibond、huangxd，新增海外平台 50 个；2026-12-17；2026-12-17 新增 15 个透明底版本",
   "icons": [
     {
       "name": "1905电影网·珠光·晴空蓝",
@@ -1045,6 +1045,66 @@
     {
       "name": "JioHotstar",
       "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_jiohotstar.png"
+    },
+    {
+      "name": "AMC·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_amc_tp.png"
+    },
+    {
+      "name": "BBC·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_bbc_tp.png"
+    },
+    {
+      "name": "Pluto TV·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_pluto_tv_tp.png"
+    },
+    {
+      "name": "Channel 4·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_channel4_tp.png"
+    },
+    {
+      "name": "FOD·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_fod_tp.png"
+    },
+    {
+      "name": "Wavve·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_wavve_tp.png"
+    },
+    {
+      "name": "Coupang Play·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_coupang_play_tp.png"
+    },
+    {
+      "name": "SOOP·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_soop_tp.png"
+    },
+    {
+      "name": "巴哈姆特动画疯·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_bahamut_anime_tp.png"
+    },
+    {
+      "name": "The Criterion Channel·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_criterion_channel_tp.png"
+    },
+    {
+      "name": "ITVX·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_itvx_tp.png"
+    },
+    {
+      "name": "Lemino·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_lemino_tp.png"
+    },
+    {
+      "name": "friDay 影音·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_friday_video_tp.png"
+    },
+    {
+      "name": "MyVideo·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_myvideo_tp.png"
+    },
+    {
+      "name": "JioHotstar·透明",
+      "url": "https://raw.githubusercontent.com/Ocean-woo/icons/main/rx_video_jiohotstar_tp.png"
     }
   ]
 }
